@@ -1,8 +1,8 @@
 Rank,Phase,Pattern,Status,Must-Solve,ID,Title,Difficulty,Acceptance %,Frequency %,URL,Repo Folder,Note
-1,1 - Core patterns (3-star),Two Pointers,Todo,,88,Merge Sorted Array,Easy,55.2%,50.0%,https://leetcode.com/problems/merge-sorted-array,,
-2,1 - Core patterns (3-star),Two Pointers,Todo,,680,Valid Palindrome II,Easy,44.5%,37.5%,https://leetcode.com/problems/valid-palindrome-ii,,
-3,1 - Core patterns (3-star),Two Pointers,Todo,,345,Reverse Vowels of a String,Easy,61.7%,37.5%,https://leetcode.com/problems/reverse-vowels-of-a-string,,
-4,1 - Core patterns (3-star),Two Pointers,Todo,Yes,26,Remove Duplicates from Sorted Array,Easy,63.2%,37.5%,https://leetcode.com/problems/remove-duplicates-from-sorted-array,,
+1,1 - Core patterns (3-star),Two Pointers,Solved,,88,Merge Sorted Array,Easy,55.2%,50.0%,https://leetcode.com/problems/merge-sorted-array,merge-sorted-array,"Solved O(m) space (forward merge w/ copy). REDO: three-pointer fill-from-the-back, O(1) space"
+2,1 - Core patterns (3-star),Two Pointers,Solved,,680,Valid Palindrome II,Easy,44.5%,37.5%,https://leetcode.com/problems/valid-palindrome-ii,valid-palindrome-ii,Solved. submission-3 and -5 identical; vestigial `removal` variable
+3,1 - Core patterns (3-star),Two Pointers,Todo,,345,Reverse Vowels of a String,Easy,61.7%,37.5%,https://leetcode.com/problems/reverse-vowels-of-a-string,,Did not sync on 2026-12-03 - likely not in the NeetCode catalogue; do on LeetCode and tell me
+4,1 - Core patterns (3-star),Two Pointers,Solved,Yes,26,Remove Duplicates from Sorted Array,Easy,63.2%,37.5%,https://leetcode.com/problems/remove-duplicates-from-sorted-array,remove-duplicates-from-sorted-array,"Solved first attempt, clean"
 5,1 - Core patterns (3-star),Two Pointers,Todo,Yes,167,Two Sum II - Input Array Is Sorted,Medium,65.4%,37.5%,https://leetcode.com/problems/two-sum-ii-input-array-is-sorted,,
 6,1 - Core patterns (3-star),Two Pointers,Todo,Yes,15,3Sum,Medium,39.4%,62.5%,https://leetcode.com/problems/3sum,,
 7,1 - Core patterns (3-star),Two Pointers,Todo,Yes,11,Container With Most Water,Medium,60.4%,62.5%,https://leetcode.com/problems/container-with-most-water,,
