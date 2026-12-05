@@ -4,8 +4,8 @@ Rank,Phase,Pattern,Status,Must-Solve,ID,Title,Difficulty,Acceptance %,Frequency 
 3,1 - Core patterns (3-star),Two Pointers,Todo,,345,Reverse Vowels of a String,Easy,61.7%,37.5%,https://leetcode.com/problems/reverse-vowels-of-a-string,,Did not sync on 2026-12-03 - likely not in the NeetCode catalogue; do on LeetCode and tell me
 4,1 - Core patterns (3-star),Two Pointers,Solved,Yes,26,Remove Duplicates from Sorted Array,Easy,63.2%,37.5%,https://leetcode.com/problems/remove-duplicates-from-sorted-array,remove-duplicates-from-sorted-array,"Solved first attempt, clean"
 5,1 - Core patterns (3-star),Two Pointers,Todo,Yes,167,Two Sum II - Input Array Is Sorted,Medium,65.4%,37.5%,https://leetcode.com/problems/two-sum-ii-input-array-is-sorted,,
-6,1 - Core patterns (3-star),Two Pointers,Todo,Yes,15,3Sum,Medium,39.4%,62.5%,https://leetcode.com/problems/3sum,,
-7,1 - Core patterns (3-star),Two Pointers,Todo,Yes,11,Container With Most Water,Medium,60.4%,62.5%,https://leetcode.com/problems/container-with-most-water,,
+6,1 - Core patterns (3-star),Two Pointers,Solved,Yes,15,3Sum,Medium,39.4%,62.5%,https://leetcode.com/problems/3sum,three-integer-sum,Solved. Correct dedup on both i and j; loop bound len-1 could be len-2 (harmless)
+7,1 - Core patterns (3-star),Two Pointers,Solved,Yes,11,Container With Most Water,Medium,60.4%,62.5%,https://leetcode.com/problems/container-with-most-water,max-water-container,Solved first attempt. Dead vars max_h/max_w
 8,1 - Core patterns (3-star),Two Pointers,Todo,,75,Sort Colors,Medium,70.0%,37.5%,https://leetcode.com/problems/sort-colors,,
 9,1 - Core patterns (3-star),Two Pointers,Todo,,80,Remove Duplicates from Sorted Array II,Medium,64.9%,37.5%,https://leetcode.com/problems/remove-duplicates-from-sorted-array-ii,,
 10,1 - Core patterns (3-star),Two Pointers,Todo,,16,3Sum Closest,Medium,48.9%,50.0%,https://leetcode.com/problems/3sum-closest,,
@@ -19,7 +19,7 @@ Rank,Phase,Pattern,Status,Must-Solve,ID,Title,Difficulty,Acceptance %,Frequency 
 18,1 - Core patterns (3-star),Sliding Window,Todo,Yes,1004,Max Consecutive Ones III,Medium,68.0%,37.5%,https://leetcode.com/problems/max-consecutive-ones-iii,,
 19,1 - Core patterns (3-star),Sliding Window,Todo,,1358,Number of Substrings Containing All Three Characters,Medium,74.4%,37.5%,https://leetcode.com/problems/number-of-substrings-containing-all-three-characters,,
 20,1 - Core patterns (3-star),Sliding Window,Todo,,1838,Frequency of the Most Frequent Element,Medium,45.0%,37.5%,https://leetcode.com/problems/frequency-of-the-most-frequent-element,,
-21,1 - Core patterns (3-star),Fast & Slow Pointers,Todo,Yes,141,Linked List Cycle,Easy,54.7%,37.5%,https://leetcode.com/problems/linked-list-cycle,,
+21,1 - Core patterns (3-star),Fast & Slow Pointers,Solved,Yes,141,Linked List Cycle,Easy,54.7%,37.5%,https://leetcode.com/problems/linked-list-cycle,linked-list-cycle-detection,Solved. Textbook Floyd
 22,1 - Core patterns (3-star),Fast & Slow Pointers,Todo,Yes,876,Middle of the Linked List,Easy,82.1%,37.5%,https://leetcode.com/problems/middle-of-the-linked-list,,
 23,1 - Core patterns (3-star),Fast & Slow Pointers,Todo,Yes,202,Happy Number,Easy,59.9%,50.0%,https://leetcode.com/problems/happy-number,,
 24,1 - Core patterns (3-star),Fast & Slow Pointers,Todo,Yes,142,Linked List Cycle II,Medium,58.5%,37.5%,https://leetcode.com/problems/linked-list-cycle-ii,,
@@ -49,7 +49,7 @@ Rank,Phase,Pattern,Status,Must-Solve,ID,Title,Difficulty,Acceptance %,Frequency 
 48,1 - Core patterns (3-star),Backtracking,Todo,Yes,39,Combination Sum,Medium,76.8%,37.5%,https://leetcode.com/problems/combination-sum,,Zero backtracking coverage in your repo
 49,1 - Core patterns (3-star),Backtracking,Todo,Yes,17,Letter Combinations of a Phone Number,Medium,66.4%,37.5%,https://leetcode.com/problems/letter-combinations-of-a-phone-number,,Zero backtracking coverage in your repo
 50,1 - Core patterns (3-star),Backtracking,Todo,,22,Generate Parentheses,Medium,78.9%,37.5%,https://leetcode.com/problems/generate-parentheses,,Zero backtracking coverage in your repo
-51,1 - Core patterns (3-star),Dynamic Programming,Todo,Yes,70,Climbing Stairs,Easy,54.2%,50.0%,https://leetcode.com/problems/climbing-stairs,,Zero DP coverage in your repo - 27 DP problems in this list
+51,1 - Core patterns (3-star),Dynamic Programming,Solved,Yes,70,Climbing Stairs,Easy,54.2%,50.0%,https://leetcode.com/problems/climbing-stairs,climbing-stairs,Solved. Cleaned to O(1) space across submissions 2 to 6; dead `i = 2` before the for loop
 52,1 - Core patterns (3-star),Dynamic Programming,Todo,,509,Fibonacci Number,Easy,74.3%,37.5%,https://leetcode.com/problems/fibonacci-number,,Zero DP coverage in your repo - 27 DP problems in this list
 53,1 - Core patterns (3-star),Dynamic Programming,Todo,Yes,198,House Robber,Medium,53.4%,37.5%,https://leetcode.com/problems/house-robber,,Zero DP coverage in your repo - 27 DP problems in this list
 54,1 - Core patterns (3-star),Dynamic Programming,Todo,,53,Maximum Subarray,Medium,53.5%,50.0%,https://leetcode.com/problems/maximum-subarray,,Zero DP coverage in your repo - 27 DP problems in this list
