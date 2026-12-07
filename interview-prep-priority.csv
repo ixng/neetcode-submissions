@@ -30,10 +30,10 @@ Rank,Phase,Pattern,Status,Must-Solve,ID,Title,Difficulty,Acceptance %,Frequency 
 29,1 - Core patterns (3-star),Binary Search,Todo,,74,Search a 2D Matrix,Medium,54.3%,37.5%,https://leetcode.com/problems/search-a-2d-matrix,,
 30,1 - Core patterns (3-star),Binary Search,Todo,,162,Find Peak Element,Medium,47.1%,37.5%,https://leetcode.com/problems/find-peak-element,,
 31,1 - Core patterns (3-star),Binary Search,Todo,,540,Single Element in a Sorted Array,Medium,59.3%,50.0%,https://leetcode.com/problems/single-element-in-a-sorted-array,,
-32,1 - Core patterns (3-star),Binary Tree / DFS,Todo,,94,Binary Tree Inorder Traversal,Easy,80.3%,37.5%,https://leetcode.com/problems/binary-tree-inorder-traversal,,Zero tree coverage in your repo - highest-leverage gap
-33,1 - Core patterns (3-star),Binary Tree / DFS,Todo,,100,Same Tree,Easy,67.5%,37.5%,https://leetcode.com/problems/same-tree,,Zero tree coverage in your repo - highest-leverage gap
+32,1 - Core patterns (3-star),Binary Tree / DFS,Solved,,94,Binary Tree Inorder Traversal,Easy,80.3%,37.5%,https://leetcode.com/problems/binary-tree-inorder-traversal,binary-tree-inorder-traversal,Solved recursive AND iterative (submission-3 stack version is textbook)
+33,1 - Core patterns (3-star),Binary Tree / DFS,Solved,,100,Same Tree,Easy,67.5%,37.5%,https://leetcode.com/problems/same-tree,same-binary-tree,Solved. Canonical multi-tree recursion
 34,1 - Core patterns (3-star),Binary Tree / DFS,Todo,,101,Symmetric Tree,Easy,61.6%,37.5%,https://leetcode.com/problems/symmetric-tree,,Zero tree coverage in your repo - highest-leverage gap
-35,1 - Core patterns (3-star),Binary Tree / DFS,Todo,,110,Balanced Binary Tree,Easy,58.7%,37.5%,https://leetcode.com/problems/balanced-binary-tree,,Zero tree coverage in your repo - highest-leverage gap
+35,1 - Core patterns (3-star),Binary Tree / DFS,Solved,,110,Balanced Binary Tree,Easy,58.7%,37.5%,https://leetcode.com/problems/balanced-binary-tree,balanced-binary-tree,"Solved. submission-2 was the O(n^2) trap; submission-4 found the O(n) bottom-up [balanced,height]"
 36,1 - Core patterns (3-star),Binary Tree / DFS,Todo,,700,Search in a Binary Search Tree,Easy,82.9%,50.0%,https://leetcode.com/problems/search-in-a-binary-search-tree,,Zero tree coverage in your repo - highest-leverage gap
 37,1 - Core patterns (3-star),Binary Tree / DFS,Todo,,108,Convert Sorted Array to Binary Search Tree,Easy,75.8%,37.5%,https://leetcode.com/problems/convert-sorted-array-to-binary-search-tree,,Zero tree coverage in your repo - highest-leverage gap
 38,1 - Core patterns (3-star),Binary Tree / DFS,Todo,,114,Flatten Binary Tree to Linked List,Medium,71.1%,37.5%,https://leetcode.com/problems/flatten-binary-tree-to-linked-list,,Zero tree coverage in your repo - highest-leverage gap
