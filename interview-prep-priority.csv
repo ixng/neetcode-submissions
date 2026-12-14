@@ -1,271 +1,271 @@
-Rank,Phase,Pattern,Source,Status,Must-Solve,ID,Title,Difficulty,Acceptance %,Frequency %,URL,Repo Folder,Note
-,Done - already solved,Two Pointers,both,Solved,,125,Valid Palindrome,Easy,53.7%,37.5%,https://leetcode.com/problems/valid-palindrome,is-palindrome,
-,Done - already solved,Two Pointers,bank,Solved,Yes,26,Remove Duplicates from Sorted Array,Easy,63.2%,37.5%,https://leetcode.com/problems/remove-duplicates-from-sorted-array,remove-duplicates-from-sorted-array,"Solved first attempt, clean"
-,Done - already solved,Two Pointers,bank,Solved,,27,Remove Element,Easy,62.1%,50.0%,https://leetcode.com/problems/remove-element,remove-element,
-,Done - already solved,Two Pointers,bank,Solved,,88,Merge Sorted Array,Easy,55.2%,50.0%,https://leetcode.com/problems/merge-sorted-array,merge-sorted-array,"Solved O(m) space (forward merge w/ copy). REDO: three-pointer fill-from-the-back, O(1) space"
-1,1 - Core patterns (3-star),Two Pointers,bank,Todo,,345,Reverse Vowels of a String,Easy,61.7%,37.5%,https://leetcode.com/problems/reverse-vowels-of-a-string,,Did not sync on 2026-12-03 - likely not in the NeetCode catalogue; do on LeetCode and tell me
-,Done - already solved,Two Pointers,bank,Solved,,680,Valid Palindrome II,Easy,44.5%,37.5%,https://leetcode.com/problems/valid-palindrome-ii,valid-palindrome-ii,Solved. submission-3 and -5 identical; vestigial `removal` variable
-,Done - already solved,Two Pointers,both,Solved,Yes,11,Container With Most Water,Medium,60.4%,62.5%,https://leetcode.com/problems/container-with-most-water,max-water-container,Solved first attempt. Dead vars max_h/max_w
-,Done - already solved,Two Pointers,both,Solved,Yes,15,3Sum,Medium,39.4%,62.5%,https://leetcode.com/problems/3sum,three-integer-sum,Solved. Correct dedup on both i and j; loop bound len-1 could be len-2 (harmless)
-2,1 - Core patterns (3-star),Two Pointers,bank,Todo,Yes,18,4Sum,Medium,41.1%,37.5%,https://leetcode.com/problems/4sum,,
-3,1 - Core patterns (3-star),Two Pointers,bank,Todo,Yes,167,Two Sum II - Input Array Is Sorted,Medium,65.4%,37.5%,https://leetcode.com/problems/two-sum-ii-input-array-is-sorted,,
-4,1 - Core patterns (3-star),Two Pointers,bank,Todo,,16,3Sum Closest,Medium,48.9%,50.0%,https://leetcode.com/problems/3sum-closest,,
-5,1 - Core patterns (3-star),Two Pointers,bank,Todo,,75,Sort Colors,Medium,70.0%,37.5%,https://leetcode.com/problems/sort-colors,,
-6,1 - Core patterns (3-star),Two Pointers,bank,Todo,,80,Remove Duplicates from Sorted Array II,Medium,64.9%,37.5%,https://leetcode.com/problems/remove-duplicates-from-sorted-array-ii,,
-7,1 - Core patterns (3-star),Two Pointers,bank,Todo,,443,String Compression,Medium,60.3%,37.5%,https://leetcode.com/problems/string-compression,,
-,Done - already solved,Sliding Window,both,Solved,,121,Best Time to Buy and Sell Stock,Easy,57.0%,62.5%,https://leetcode.com/problems/best-time-to-buy-and-sell-stock,buy-and-sell-crypto,
-8,1 - Core patterns (3-star),Sliding Window,bank,Todo,,219,Contains Duplicate II,Easy,51.5%,37.5%,https://leetcode.com/problems/contains-duplicate-ii,,
-9,1 - Core patterns (3-star),Sliding Window,bank,Todo,,485,Max Consecutive Ones,Easy,65.6%,50.0%,https://leetcode.com/problems/max-consecutive-ones,,
-10,1 - Core patterns (3-star),Sliding Window,bank,Todo,,643,Maximum Average Subarray I,Easy,48.4%,37.5%,https://leetcode.com/problems/maximum-average-subarray-i,,
-,Done - already solved,Sliding Window,both,Solved,Yes,3,Longest Substring Without Repeating Characters,Medium,39.4%,75.0%,https://leetcode.com/problems/longest-substring-without-repeating-characters,longest-substring-without-duplicates,
-,Done - already solved,Sliding Window,both,Solved,Yes,424,Longest Repeating Character Replacement,Medium,60.1%,37.5%,https://leetcode.com/problems/longest-repeating-character-replacement,longest-repeating-substring-with-replacement,
-11,1 - Core patterns (3-star),Sliding Window,150,Todo,Yes,567,Permutation in String,Medium,,,https://leetcode.com/problems/permutation-in-string,,
-12,1 - Core patterns (3-star),Sliding Window,bank,Todo,Yes,904,Fruit Into Baskets,Medium,51.7%,50.0%,https://leetcode.com/problems/fruit-into-baskets,,
-13,1 - Core patterns (3-star),Sliding Window,bank,Todo,Yes,1004,Max Consecutive Ones III,Medium,68.0%,37.5%,https://leetcode.com/problems/max-consecutive-ones-iii,,
-14,1 - Core patterns (3-star),Sliding Window,bank,Todo,,209,Minimum Size Subarray Sum,Medium,52.2%,50.0%,https://leetcode.com/problems/minimum-size-subarray-sum,,
-15,1 - Core patterns (3-star),Sliding Window,bank,Todo,,1358,Number of Substrings Containing All Three Characters,Medium,74.4%,37.5%,https://leetcode.com/problems/number-of-substrings-containing-all-three-characters,,
-16,1 - Core patterns (3-star),Sliding Window,bank,Todo,,1838,Frequency of the Most Frequent Element,Medium,45.0%,37.5%,https://leetcode.com/problems/frequency-of-the-most-frequent-element,,
+Rank,Wave,Pattern,Source,Status,Must-Solve,ID,Title,Difficulty,Acceptance %,Frequency %,URL,Repo Folder,Note
+1,"1 - Breadth: new pattern, do first",Backtracking,150,Todo,Yes,78,Subsets,Medium,,,https://leetcode.com/problems/subsets,,
+2,"1 - Breadth: new pattern, do first",Backtracking,both,Todo,Yes,46,Permutations,Medium,82.1%,37.5%,https://leetcode.com/problems/permutations,,Zero backtracking coverage in your repo
+3,"1 - Breadth: new pattern, do first",Dynamic Programming,both,Todo,Yes,198,House Robber,Medium,53.4%,37.5%,https://leetcode.com/problems/house-robber,,Zero DP coverage in your repo - 27 DP problems in this list
+4,"1 - Breadth: new pattern, do first",Dynamic Programming,both,Todo,Yes,322,Coin Change,Medium,48.7%,37.5%,https://leetcode.com/problems/coin-change,,Zero DP coverage in your repo - 27 DP problems in this list
+5,"1 - Breadth: new pattern, do first",Dynamic Programming,150,Todo,Yes,1143,Longest Common Subsequence,Medium,,,https://leetcode.com/problems/longest-common-subsequence,,
+6,"1 - Breadth: new pattern, do first",Intervals,150,Todo,,56,Merge Intervals,Medium,,,https://leetcode.com/problems/merge-intervals,,
+7,"1 - Breadth: new pattern, do first",Intervals,150,Todo,Yes,253,Meeting Rooms II,Medium,,,https://leetcode.com/problems/meeting-rooms-ii,,
+8,"1 - Breadth: new pattern, do first",Monotonic Stack,150,Todo,Yes,739,Daily Temperatures,Medium,,,https://leetcode.com/problems/daily-temperatures,,
+9,"1 - Breadth: new pattern, do first",Heap / Priority Queue,both,Todo,Yes,215,Kth Largest Element in an Array,Medium,69.1%,50.0%,https://leetcode.com/problems/kth-largest-element-in-an-array,,
+10,"1 - Breadth: new pattern, do first",Trie / Prefix,150,Todo,Yes,208,Implement Trie (Prefix Tree),Medium,,,https://leetcode.com/problems/implement-trie-prefix-tree,,
+11,"1 - Breadth: new pattern, do first",Topological Sort,both,Todo,Yes,207,Course Schedule,Medium,51.8%,37.5%,https://leetcode.com/problems/course-schedule,,
+12,"1 - Breadth: new pattern, do first",Dijkstra,bank,Todo,Yes,743,Network Delay Time,Medium,61.0%,37.5%,https://leetcode.com/problems/network-delay-time,,
+13,"1 - Breadth: new pattern, do first",Union-Find,150,Todo,,323,Number of Connected Components in an Undirected Graph,Medium,,,https://leetcode.com/problems/number-of-connected-components-in-an-undirected-graph,,
+14,"1 - Breadth: new pattern, do first",Graph DFS & BFS,150,Todo,Yes,133,Clone Graph,Medium,,,https://leetcode.com/problems/clone-graph,,
+15,"1 - Breadth: new pattern, do first",Fast & Slow Pointers,bank,Todo,Yes,142,Linked List Cycle II,Medium,58.5%,37.5%,https://leetcode.com/problems/linked-list-cycle-ii,,
+16,"1 - Breadth: new pattern, do first",Prefix Sum,bank,Todo,Yes,560,Subarray Sum Equals K,Medium,47.7%,50.0%,https://leetcode.com/problems/subarray-sum-equals-k,,
+17,"1 - Breadth: new pattern, do first",Binary Tree / DFS,150,Todo,Yes,236,Lowest Common Ancestor of a Binary Tree,Medium,,,https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree,,
+18,2 - Depth: must-solve Easy/Medium,Backtracking,both,Todo,Yes,39,Combination Sum,Medium,76.8%,37.5%,https://leetcode.com/problems/combination-sum,,Zero backtracking coverage in your repo
+19,2 - Depth: must-solve Easy/Medium,Backtracking,150,Todo,Yes,79,Word Search,Medium,,,https://leetcode.com/problems/word-search,,
+20,2 - Depth: must-solve Easy/Medium,Backtracking,150,Todo,Yes,131,Palindrome Partitioning,Medium,,,https://leetcode.com/problems/palindrome-partitioning,,
+21,2 - Depth: must-solve Easy/Medium,Backtracking,bank,Todo,Yes,17,Letter Combinations of a Phone Number,Medium,66.4%,37.5%,https://leetcode.com/problems/letter-combinations-of-a-phone-number,,Zero backtracking coverage in your repo
+22,2 - Depth: must-solve Easy/Medium,Backtracking,bank,Todo,Yes,90,Subsets II,Medium,61.6%,37.5%,https://leetcode.com/problems/subsets-ii,,Zero backtracking coverage in your repo
+,Done - already solved,Dynamic Programming,both,Solved,Yes,70,Climbing Stairs,Easy,54.2%,50.0%,https://leetcode.com/problems/climbing-stairs,climbing-stairs,Solved. Cleaned to O(1) space across submissions 2 to 6; dead `i = 2` before the for loop
+23,2 - Depth: must-solve Easy/Medium,Dynamic Programming,150,Todo,Yes,62,Unique Paths,Medium,,,https://leetcode.com/problems/unique-paths,,
+24,2 - Depth: must-solve Easy/Medium,Dynamic Programming,150,Todo,Yes,64,Minimum Path Sum,Medium,,,https://leetcode.com/problems/minimum-path-sum,,
+25,2 - Depth: must-solve Easy/Medium,Dynamic Programming,both,Todo,Yes,72,Edit Distance,Medium,60.9%,37.5%,https://leetcode.com/problems/edit-distance,,Zero DP coverage in your repo - 27 DP problems in this list
+26,2 - Depth: must-solve Easy/Medium,Dynamic Programming,150,Todo,Yes,91,Decode Ways,Medium,,,https://leetcode.com/problems/decode-ways,,
+27,2 - Depth: must-solve Easy/Medium,Dynamic Programming,150,Todo,Yes,213,House Robber II,Medium,,,https://leetcode.com/problems/house-robber-ii,,
+28,2 - Depth: must-solve Easy/Medium,Dynamic Programming,both,Todo,Yes,300,Longest Increasing Subsequence,Medium,59.7%,37.5%,https://leetcode.com/problems/longest-increasing-subsequence,,Zero DP coverage in your repo - 27 DP problems in this list
+29,2 - Depth: must-solve Easy/Medium,Dynamic Programming,150,Todo,Yes,416,Partition Equal Subset Sum,Medium,,,https://leetcode.com/problems/partition-equal-subset-sum,,
+30,2 - Depth: must-solve Easy/Medium,Dynamic Programming,bank,Todo,Yes,518,Coin Change II,Medium,59.6%,37.5%,https://leetcode.com/problems/coin-change-ii,,Zero DP coverage in your repo - 27 DP problems in this list
+31,2 - Depth: must-solve Easy/Medium,Intervals,bank,Todo,Yes,452,Minimum Number of Arrows to Burst Balloons,Medium,61.7%,37.5%,https://leetcode.com/problems/minimum-number-of-arrows-to-burst-balloons,,
+32,2 - Depth: must-solve Easy/Medium,Monotonic Stack,bank,Todo,Yes,496,Next Greater Element I,Easy,76.5%,37.5%,https://leetcode.com/problems/next-greater-element-i,,
+33,2 - Depth: must-solve Easy/Medium,Monotonic Stack,bank,Todo,Yes,503,Next Greater Element II,Medium,68.7%,37.5%,https://leetcode.com/problems/next-greater-element-ii,,
+,Done - already solved,Heap / Priority Queue,both,Solved,Yes,347,Top K Frequent Elements,Medium,66.8%,37.5%,https://leetcode.com/problems/top-k-frequent-elements,top-k-elements-in-list,
+34,2 - Depth: must-solve Easy/Medium,Heap / Priority Queue,150,Todo,Yes,621,Task Scheduler,Medium,,,https://leetcode.com/problems/task-scheduler,,
+35,2 - Depth: must-solve Easy/Medium,Trie / Prefix,150,Todo,Yes,211,Design Add and Search Words Data Structure,Medium,,,https://leetcode.com/problems/design-add-and-search-words-data-structure,,
+36,2 - Depth: must-solve Easy/Medium,Topological Sort,150,Todo,Yes,210,Course Schedule II,Medium,,,https://leetcode.com/problems/course-schedule-ii,,
+,Done - already solved,Graph DFS & BFS,both,Solved,Yes,200,Number of Islands,Medium,64.7%,37.5%,https://leetcode.com/problems/number-of-islands,count-number-of-islands,Solved after 6 attempts; final version correct
+,Done - already solved,Graph DFS & BFS,both,Solved,Yes,994,Rotting Oranges,Medium,59.0%,37.5%,https://leetcode.com/problems/rotting-oranges,rotting-fruit,"Solved first attempt. Multi-source BFS, `while queue and fresh > 0` avoids the off-by-one minute"
 ,Done - already solved,Fast & Slow Pointers,both,Solved,Yes,141,Linked List Cycle,Easy,54.7%,37.5%,https://leetcode.com/problems/linked-list-cycle,linked-list-cycle-detection,Solved. Textbook Floyd
-17,1 - Core patterns (3-star),Fast & Slow Pointers,both,Todo,Yes,202,Happy Number,Easy,59.9%,50.0%,https://leetcode.com/problems/happy-number,,
-18,1 - Core patterns (3-star),Fast & Slow Pointers,bank,Todo,Yes,876,Middle of the Linked List,Easy,82.1%,37.5%,https://leetcode.com/problems/middle-of-the-linked-list,,
-19,1 - Core patterns (3-star),Fast & Slow Pointers,bank,Todo,Yes,142,Linked List Cycle II,Medium,58.5%,37.5%,https://leetcode.com/problems/linked-list-cycle-ii,,
-20,1 - Core patterns (3-star),Fast & Slow Pointers,bank,Todo,Yes,287,Find the Duplicate Number,Medium,64.6%,50.0%,https://leetcode.com/problems/find-the-duplicate-number,,
-21,1 - Core patterns (3-star),Fast & Slow Pointers,bank,Todo,,457,Circular Array Loop,Medium,37.8%,37.5%,https://leetcode.com/problems/circular-array-loop,,
-,Done - already solved,Binary Search,both,Solved,Yes,704,Binary Search,Easy,61.1%,37.5%,https://leetcode.com/problems/binary-search,binary-search,
-22,1 - Core patterns (3-star),Binary Search,bank,Todo,Yes,35,Search Insert Position,Easy,51.7%,37.5%,https://leetcode.com/problems/search-insert-position,,
-23,1 - Core patterns (3-star),Binary Search,bank,Todo,,69,Sqrt(x),Easy,42.1%,62.5%,https://leetcode.com/problems/sqrtx,,
-24,1 - Core patterns (3-star),Binary Search,bank,Todo,,278,First Bad Version,Easy,47.3%,37.5%,https://leetcode.com/problems/first-bad-version,,
-,Done - already solved,Binary Search,both,Solved,Yes,33,Search in Rotated Sorted Array,Medium,45.2%,50.0%,https://leetcode.com/problems/search-in-rotated-sorted-array,find-target-in-rotated-sorted-array,
-25,1 - Core patterns (3-star),Binary Search,150,Todo,Yes,153,Find Minimum in Rotated Sorted Array,Medium,,,https://leetcode.com/problems/find-minimum-in-rotated-sorted-array,,
-,Done - already solved,Binary Search,both,Solved,Yes,875,Koko Eating Bananas,Medium,50.2%,50.0%,https://leetcode.com/problems/koko-eating-bananas,eating-bananas,
-26,1 - Core patterns (3-star),Binary Search,both,Todo,,74,Search a 2D Matrix,Medium,54.3%,37.5%,https://leetcode.com/problems/search-a-2d-matrix,,
-27,1 - Core patterns (3-star),Binary Search,150,Todo,,981,Time Based Key-Value Store,Medium,,,https://leetcode.com/problems/time-based-key-value-store,,
-28,1 - Core patterns (3-star),Binary Search,bank,Todo,,162,Find Peak Element,Medium,47.1%,37.5%,https://leetcode.com/problems/find-peak-element,,
-29,1 - Core patterns (3-star),Binary Search,bank,Todo,,540,Single Element in a Sorted Array,Medium,59.3%,50.0%,https://leetcode.com/problems/single-element-in-a-sorted-array,,
+37,2 - Depth: must-solve Easy/Medium,Fast & Slow Pointers,both,Todo,Yes,202,Happy Number,Easy,59.9%,50.0%,https://leetcode.com/problems/happy-number,,
+38,2 - Depth: must-solve Easy/Medium,Fast & Slow Pointers,bank,Todo,Yes,876,Middle of the Linked List,Easy,82.1%,37.5%,https://leetcode.com/problems/middle-of-the-linked-list,,
+39,2 - Depth: must-solve Easy/Medium,Fast & Slow Pointers,bank,Todo,Yes,287,Find the Duplicate Number,Medium,64.6%,50.0%,https://leetcode.com/problems/find-the-duplicate-number,,
 ,Done - already solved,Binary Tree / DFS,150,Solved,Yes,104,Maximum Depth of Binary Tree,Easy,,,https://leetcode.com/problems/maximum-depth-of-binary-tree,depth-of-binary-tree,Solved (redone cold)
 ,Done - already solved,Binary Tree / DFS,150,Solved,Yes,226,Invert Binary Tree,Easy,,,https://leetcode.com/problems/invert-binary-tree,invert-a-binary-tree,Solved via BFS; write the 3-line recursive version too
-,Done - already solved,Binary Tree / DFS,both,Solved,,100,Same Tree,Easy,67.5%,37.5%,https://leetcode.com/problems/same-tree,same-binary-tree,Solved. Canonical multi-tree recursion
-,1 - Core patterns (3-star),Binary Tree / DFS,150,Solved,,572,Subtree of Another Tree,Easy,,,https://leetcode.com/problems/subtree-of-another-tree,subtree-of-a-binary-tree,"Solved. isSubtree + sameTree composition, O(n*m)"
-,Done - already solved,Binary Tree / DFS,bank,Solved,,94,Binary Tree Inorder Traversal,Easy,80.3%,37.5%,https://leetcode.com/problems/binary-tree-inorder-traversal,binary-tree-inorder-traversal,Solved recursive AND iterative (submission-3 stack version is textbook)
-30,1 - Core patterns (3-star),Binary Tree / DFS,bank,Todo,,101,Symmetric Tree,Easy,61.6%,37.5%,https://leetcode.com/problems/symmetric-tree,,Zero tree coverage in your repo - highest-leverage gap
-31,1 - Core patterns (3-star),Binary Tree / DFS,bank,Todo,,108,Convert Sorted Array to Binary Search Tree,Easy,75.8%,37.5%,https://leetcode.com/problems/convert-sorted-array-to-binary-search-tree,,Zero tree coverage in your repo - highest-leverage gap
-,Done - already solved,Binary Tree / DFS,bank,Solved,,110,Balanced Binary Tree,Easy,58.7%,37.5%,https://leetcode.com/problems/balanced-binary-tree,balanced-binary-tree,"Solved. submission-2 was the O(n^2) trap; submission-4 found the O(n) bottom-up [balanced,height]"
-32,1 - Core patterns (3-star),Binary Tree / DFS,bank,Todo,,700,Search in a Binary Search Tree,Easy,82.9%,50.0%,https://leetcode.com/problems/search-in-a-binary-search-tree,,Zero tree coverage in your repo - highest-leverage gap
-,1 - Core patterns (3-star),Binary Tree / DFS,150,Solved,Yes,98,Validate Binary Search Tree,Medium,,,https://leetcode.com/problems/validate-binary-search-tree,valid-binary-search-tree,Solved with the bounds approach
+,Done - already solved,Binary Tree / DFS,150,Solved,Yes,98,Validate Binary Search Tree,Medium,,,https://leetcode.com/problems/validate-binary-search-tree,valid-binary-search-tree,Solved with the bounds approach
 ,Done - already solved,Binary Tree / DFS,150,Solved,Yes,102,Binary Tree Level Order Traversal,Medium,,,https://leetcode.com/problems/binary-tree-level-order-traversal,level-order-traversal-of-binary-tree,Solved; submission-1 is the corrected canonical form
-33,1 - Core patterns (3-star),Binary Tree / DFS,150,Todo,Yes,236,Lowest Common Ancestor of a Binary Tree,Medium,,,https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree,,
-34,1 - Core patterns (3-star),Binary Tree / DFS,150,Todo,,105,Construct Binary Tree from Preorder and Inorder Traversal,Medium,,,https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal,,
-35,1 - Core patterns (3-star),Binary Tree / DFS,150,Todo,,173,Binary Search Tree Iterator,Medium,,,https://leetcode.com/problems/binary-search-tree-iterator,,
-36,1 - Core patterns (3-star),Binary Tree / DFS,150,Todo,,230,Kth Smallest Element in a BST,Medium,,,https://leetcode.com/problems/kth-smallest-element-in-a-bst,,
-37,1 - Core patterns (3-star),Binary Tree / DFS,bank,Todo,,114,Flatten Binary Tree to Linked List,Medium,71.1%,37.5%,https://leetcode.com/problems/flatten-binary-tree-to-linked-list,,Zero tree coverage in your repo - highest-leverage gap
-,1 - Core patterns (3-star),Binary Tree / DFS,extra,Solved,,199,Binary Tree Right Side View,Medium,,,https://leetcode.com/problems/binary-tree-right-side-view,binary-tree-right-side-view,"Solved first attempt, canonical BFS shape"
-38,1 - Core patterns (3-star),Binary Tree / DFS,bank,Todo,,662,Maximum Width of Binary Tree,Medium,45.8%,37.5%,https://leetcode.com/problems/maximum-width-of-binary-tree,,Zero tree coverage in your repo - highest-leverage gap
-39,1 - Core patterns (3-star),Binary Tree / DFS,bank,Todo,,863,All Nodes Distance K in Binary Tree,Medium,67.8%,37.5%,https://leetcode.com/problems/all-nodes-distance-k-in-binary-tree,,Zero tree coverage in your repo - highest-leverage gap
-40,1 - Core patterns (3-star),Binary Tree / DFS,bank,Todo,,1110,Delete Nodes And Return Forest,Medium,72.5%,37.5%,https://leetcode.com/problems/delete-nodes-and-return-forest,,Zero tree coverage in your repo - highest-leverage gap
-41,1 - Core patterns (3-star),Graph DFS & BFS,150,Todo,Yes,133,Clone Graph,Medium,,,https://leetcode.com/problems/clone-graph,,
-,1 - Core patterns (3-star),Graph DFS & BFS,both,Solved,Yes,200,Number of Islands,Medium,64.7%,37.5%,https://leetcode.com/problems/number-of-islands,count-number-of-islands,Solved after 6 attempts; final version correct
-,1 - Core patterns (3-star),Graph DFS & BFS,both,Solved,Yes,994,Rotting Oranges,Medium,59.0%,37.5%,https://leetcode.com/problems/rotting-oranges,rotting-fruit,"Solved first attempt. Multi-source BFS, `while queue and fresh > 0` avoids the off-by-one minute"
-42,1 - Core patterns (3-star),Graph DFS & BFS,150,Todo,,130,Surrounded Regions,Medium,,,https://leetcode.com/problems/surrounded-regions,,
-43,1 - Core patterns (3-star),Graph DFS & BFS,both,Todo,,417,Pacific Atlantic Water Flow,Medium,61.2%,37.5%,https://leetcode.com/problems/pacific-atlantic-water-flow,,Zero graph coverage in your repo
-,1 - Core patterns (3-star),Graph DFS & BFS,both,Solved,,695,Max Area of Island,Medium,74.1%,37.5%,https://leetcode.com/problems/max-area-of-island,max-area-of-island,Solved. dfs returns 1+sum of neighbours; dead `count = 0` in the loop
-44,1 - Core patterns (3-star),Backtracking,both,Todo,Yes,39,Combination Sum,Medium,76.8%,37.5%,https://leetcode.com/problems/combination-sum,,Zero backtracking coverage in your repo
-45,1 - Core patterns (3-star),Backtracking,both,Todo,Yes,46,Permutations,Medium,82.1%,37.5%,https://leetcode.com/problems/permutations,,Zero backtracking coverage in your repo
-46,1 - Core patterns (3-star),Backtracking,150,Todo,Yes,78,Subsets,Medium,,,https://leetcode.com/problems/subsets,,
-47,1 - Core patterns (3-star),Backtracking,150,Todo,Yes,79,Word Search,Medium,,,https://leetcode.com/problems/word-search,,
-48,1 - Core patterns (3-star),Backtracking,150,Todo,Yes,131,Palindrome Partitioning,Medium,,,https://leetcode.com/problems/palindrome-partitioning,,
-49,1 - Core patterns (3-star),Backtracking,both,Todo,,22,Generate Parentheses,Medium,78.9%,37.5%,https://leetcode.com/problems/generate-parentheses,,Zero backtracking coverage in your repo
-50,1 - Core patterns (3-star),Backtracking,bank,Todo,Yes,17,Letter Combinations of a Phone Number,Medium,66.4%,37.5%,https://leetcode.com/problems/letter-combinations-of-a-phone-number,,Zero backtracking coverage in your repo
-51,1 - Core patterns (3-star),Backtracking,bank,Todo,Yes,90,Subsets II,Medium,61.6%,37.5%,https://leetcode.com/problems/subsets-ii,,Zero backtracking coverage in your repo
-,Done - already solved,Dynamic Programming,both,Solved,Yes,70,Climbing Stairs,Easy,54.2%,50.0%,https://leetcode.com/problems/climbing-stairs,climbing-stairs,Solved. Cleaned to O(1) space across submissions 2 to 6; dead `i = 2` before the for loop
-52,1 - Core patterns (3-star),Dynamic Programming,bank,Todo,,509,Fibonacci Number,Easy,74.3%,37.5%,https://leetcode.com/problems/fibonacci-number,,Zero DP coverage in your repo - 27 DP problems in this list
-53,1 - Core patterns (3-star),Dynamic Programming,150,Todo,Yes,62,Unique Paths,Medium,,,https://leetcode.com/problems/unique-paths,,
-54,1 - Core patterns (3-star),Dynamic Programming,150,Todo,Yes,64,Minimum Path Sum,Medium,,,https://leetcode.com/problems/minimum-path-sum,,
-55,1 - Core patterns (3-star),Dynamic Programming,both,Todo,Yes,72,Edit Distance,Medium,60.9%,37.5%,https://leetcode.com/problems/edit-distance,,Zero DP coverage in your repo - 27 DP problems in this list
-56,1 - Core patterns (3-star),Dynamic Programming,150,Todo,Yes,91,Decode Ways,Medium,,,https://leetcode.com/problems/decode-ways,,
-57,1 - Core patterns (3-star),Dynamic Programming,both,Todo,Yes,198,House Robber,Medium,53.4%,37.5%,https://leetcode.com/problems/house-robber,,Zero DP coverage in your repo - 27 DP problems in this list
-58,1 - Core patterns (3-star),Dynamic Programming,150,Todo,Yes,213,House Robber II,Medium,,,https://leetcode.com/problems/house-robber-ii,,
-59,1 - Core patterns (3-star),Dynamic Programming,both,Todo,Yes,300,Longest Increasing Subsequence,Medium,59.7%,37.5%,https://leetcode.com/problems/longest-increasing-subsequence,,Zero DP coverage in your repo - 27 DP problems in this list
-60,1 - Core patterns (3-star),Dynamic Programming,both,Todo,Yes,322,Coin Change,Medium,48.7%,37.5%,https://leetcode.com/problems/coin-change,,Zero DP coverage in your repo - 27 DP problems in this list
-61,1 - Core patterns (3-star),Dynamic Programming,150,Todo,Yes,416,Partition Equal Subset Sum,Medium,,,https://leetcode.com/problems/partition-equal-subset-sum,,
-62,1 - Core patterns (3-star),Dynamic Programming,150,Todo,Yes,1143,Longest Common Subsequence,Medium,,,https://leetcode.com/problems/longest-common-subsequence,,
-63,1 - Core patterns (3-star),Dynamic Programming,both,Todo,,5,Longest Palindromic Substring,Medium,38.2%,50.0%,https://leetcode.com/problems/longest-palindromic-substring,,Zero DP coverage in your repo - 27 DP problems in this list
-64,1 - Core patterns (3-star),Dynamic Programming,both,Todo,,53,Maximum Subarray,Medium,53.5%,50.0%,https://leetcode.com/problems/maximum-subarray,,Zero DP coverage in your repo - 27 DP problems in this list
-65,1 - Core patterns (3-star),Dynamic Programming,150,Todo,,139,Word Break,Medium,,,https://leetcode.com/problems/word-break,,
-66,1 - Core patterns (3-star),Dynamic Programming,both,Todo,,152,Maximum Product Subarray,Medium,36.7%,37.5%,https://leetcode.com/problems/maximum-product-subarray,,Zero DP coverage in your repo - 27 DP problems in this list
-67,1 - Core patterns (3-star),Dynamic Programming,150,Todo,,221,Maximal Square,Medium,,,https://leetcode.com/problems/maximal-square,,
-68,1 - Core patterns (3-star),Dynamic Programming,150,Todo,,377,Combination Sum IV,Medium,,,https://leetcode.com/problems/combination-sum-iv,,
-69,1 - Core patterns (3-star),Dynamic Programming,150,Todo,,516,Longest Palindromic Subsequence,Medium,,,https://leetcode.com/problems/longest-palindromic-subsequence,,
-70,1 - Core patterns (3-star),Dynamic Programming,150,Todo,,647,Palindromic Substrings,Medium,,,https://leetcode.com/problems/palindromic-substrings,,
-71,1 - Core patterns (3-star),Dynamic Programming,bank,Todo,Yes,518,Coin Change II,Medium,59.6%,37.5%,https://leetcode.com/problems/coin-change-ii,,Zero DP coverage in your repo - 27 DP problems in this list
-72,1 - Core patterns (3-star),Dynamic Programming,bank,Todo,,96,Unique Binary Search Trees,Medium,63.9%,37.5%,https://leetcode.com/problems/unique-binary-search-trees,,Zero DP coverage in your repo - 27 DP problems in this list
-73,1 - Core patterns (3-star),Dynamic Programming,bank,Todo,,343,Integer Break,Medium,62.5%,37.5%,https://leetcode.com/problems/integer-break,,Zero DP coverage in your repo - 27 DP problems in this list
-74,1 - Core patterns (3-star),Dynamic Programming,bank,Todo,,368,Largest Divisible Subset,Medium,49.9%,37.5%,https://leetcode.com/problems/largest-divisible-subset,,Zero DP coverage in your repo - 27 DP problems in this list
-75,1 - Core patterns (3-star),Dynamic Programming,bank,Todo,,918,Maximum Sum Circular Subarray,Medium,50.7%,37.5%,https://leetcode.com/problems/maximum-sum-circular-subarray,,Zero DP coverage in your repo - 27 DP problems in this list
-76,2 - Secondary patterns (2-star),Monotonic Stack,bank,Todo,Yes,496,Next Greater Element I,Easy,76.5%,37.5%,https://leetcode.com/problems/next-greater-element-i,,
-77,2 - Secondary patterns (2-star),Monotonic Stack,150,Todo,Yes,739,Daily Temperatures,Medium,,,https://leetcode.com/problems/daily-temperatures,,
-78,2 - Secondary patterns (2-star),Monotonic Stack,150,Todo,,853,Car Fleet,Medium,,,https://leetcode.com/problems/car-fleet,,
-79,2 - Secondary patterns (2-star),Monotonic Stack,bank,Todo,Yes,503,Next Greater Element II,Medium,68.7%,37.5%,https://leetcode.com/problems/next-greater-element-ii,,
-80,2 - Secondary patterns (2-star),Monotonic Stack,bank,Todo,,907,Sum of Subarray Minimums,Medium,38.8%,37.5%,https://leetcode.com/problems/sum-of-subarray-minimums,,
-,Done - already solved,Stack,both,Solved,,20,Valid Parentheses,Easy,44.5%,62.5%,https://leetcode.com/problems/valid-parentheses,validate-parentheses,
-81,2 - Secondary patterns (2-star),Stack,bank,Todo,,225,Implement Stack using Queues,Easy,70.4%,37.5%,https://leetcode.com/problems/implement-stack-using-queues,,
-82,2 - Secondary patterns (2-star),Stack,bank,Todo,,1021,Remove Outermost Parentheses,Easy,87.3%,37.5%,https://leetcode.com/problems/remove-outermost-parentheses,,
-83,2 - Secondary patterns (2-star),Stack,both,Todo,,150,Evaluate Reverse Polish Notation,Medium,58.2%,37.5%,https://leetcode.com/problems/evaluate-reverse-polish-notation,,
-84,2 - Secondary patterns (2-star),Stack,150,Todo,,155,Min Stack,Medium,,,https://leetcode.com/problems/min-stack,,
-85,2 - Secondary patterns (2-star),Stack,150,Todo,,227,Basic Calculator II,Medium,,,https://leetcode.com/problems/basic-calculator-ii,,
-,Done - already solved,Stack,bank,Solved,,394,Decode String,Medium,62.9%,37.5%,https://leetcode.com/problems/decode-string,decode-string,
-86,2 - Secondary patterns (2-star),Heap / Priority Queue,bank,Todo,,1046,Last Stone Weight,Easy,66.6%,37.5%,https://leetcode.com/problems/last-stone-weight,,
-87,2 - Secondary patterns (2-star),Heap / Priority Queue,both,Todo,Yes,215,Kth Largest Element in an Array,Medium,69.1%,50.0%,https://leetcode.com/problems/kth-largest-element-in-an-array,,
-,Done - already solved,Heap / Priority Queue,both,Solved,Yes,347,Top K Frequent Elements,Medium,66.8%,37.5%,https://leetcode.com/problems/top-k-frequent-elements,top-k-elements-in-list,
-88,2 - Secondary patterns (2-star),Heap / Priority Queue,150,Todo,Yes,621,Task Scheduler,Medium,,,https://leetcode.com/problems/task-scheduler,,
-89,2 - Secondary patterns (2-star),Heap / Priority Queue,bank,Todo,,2225,Find Players With Zero or One Losses,Medium,72.4%,37.5%,https://leetcode.com/problems/find-players-with-zero-or-one-losses,,
-90,2 - Secondary patterns (2-star),Trie / Prefix,bank,Todo,,14,Longest Common Prefix,Easy,47.9%,62.5%,https://leetcode.com/problems/longest-common-prefix,,
-91,2 - Secondary patterns (2-star),Trie / Prefix,150,Todo,Yes,208,Implement Trie (Prefix Tree),Medium,,,https://leetcode.com/problems/implement-trie-prefix-tree,,
-92,2 - Secondary patterns (2-star),Trie / Prefix,150,Todo,Yes,211,Design Add and Search Words Data Structure,Medium,,,https://leetcode.com/problems/design-add-and-search-words-data-structure,,
-93,2 - Secondary patterns (2-star),Trie / Prefix,bank,Todo,,3043,Find the Length of the Longest Common Prefix,Medium,62.3%,37.5%,https://leetcode.com/problems/find-the-length-of-the-longest-common-prefix,,
-94,2 - Secondary patterns (2-star),Prefix Sum,bank,Todo,,1480,Running Sum of 1d Array,Easy,87.0%,37.5%,https://leetcode.com/problems/running-sum-of-1d-array,,
-95,2 - Secondary patterns (2-star),Prefix Sum,bank,Todo,,1732,Find the Highest Altitude,Easy,84.7%,50.0%,https://leetcode.com/problems/find-the-highest-altitude,,
-96,2 - Secondary patterns (2-star),Prefix Sum,both,Todo,,238,Product of Array Except Self,Medium,69.1%,37.5%,https://leetcode.com/problems/product-of-array-except-self,,
-97,2 - Secondary patterns (2-star),Prefix Sum,bank,Todo,Yes,560,Subarray Sum Equals K,Medium,47.7%,50.0%,https://leetcode.com/problems/subarray-sum-equals-k,,
-98,2 - Secondary patterns (2-star),Prefix Sum,bank,Todo,,974,Subarray Sums Divisible by K,Medium,56.5%,37.5%,https://leetcode.com/problems/subarray-sums-divisible-by-k,,
-99,2 - Secondary patterns (2-star),Prefix Sum,bank,Todo,,3737,Count Subarrays With Majority Element I,Medium,75.7%,37.5%,https://leetcode.com/problems/count-subarrays-with-majority-element-i,,
-100,2 - Secondary patterns (2-star),Greedy,bank,Todo,,605,Can Place Flowers,Easy,29.2%,37.5%,https://leetcode.com/problems/can-place-flowers,,"Acceptance 29.2% - lowest in the list, edge cases bite"
-101,2 - Secondary patterns (2-star),Greedy,bank,Todo,,1502,Can Make Arithmetic Progression From Sequence,Easy,68.8%,37.5%,https://leetcode.com/problems/can-make-arithmetic-progression-from-sequence,,
-102,2 - Secondary patterns (2-star),Greedy,both,Todo,Yes,45,Jump Game II,Medium,43.1%,37.5%,https://leetcode.com/problems/jump-game-ii,,
-103,2 - Secondary patterns (2-star),Greedy,both,Todo,Yes,55,Jump Game,Medium,41.2%,37.5%,https://leetcode.com/problems/jump-game,,
-104,2 - Secondary patterns (2-star),Greedy,150,Todo,,134,Gas Station,Medium,,,https://leetcode.com/problems/gas-station,,
-105,2 - Secondary patterns (2-star),Greedy,150,Todo,,846,Hand of Straights,Medium,,,https://leetcode.com/problems/hand-of-straights,,
-106,2 - Secondary patterns (2-star),Greedy,bank,Todo,,122,Best Time to Buy and Sell Stock II,Medium,71.3%,50.0%,https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii,,
-107,2 - Secondary patterns (2-star),Greedy,bank,Todo,,1589,Maximum Sum Obtained of Any Permutation,Medium,41.2%,37.5%,https://leetcode.com/problems/maximum-sum-obtained-of-any-permutation,,
-108,2 - Secondary patterns (2-star),Greedy,bank,Todo,,1846,Maximum Element After Decreasing and Rearranging,Medium,69.1%,37.5%,https://leetcode.com/problems/maximum-element-after-decreasing-and-rearranging,,
-109,2 - Secondary patterns (2-star),Intervals,150,Todo,,252,Meeting Rooms,Easy,,,https://leetcode.com/problems/meeting-rooms,,
-110,2 - Secondary patterns (2-star),Intervals,150,Todo,Yes,253,Meeting Rooms II,Medium,,,https://leetcode.com/problems/meeting-rooms-ii,,
-111,2 - Secondary patterns (2-star),Intervals,150,Todo,,56,Merge Intervals,Medium,,,https://leetcode.com/problems/merge-intervals,,
-112,2 - Secondary patterns (2-star),Intervals,150,Todo,,57,Insert Interval,Medium,,,https://leetcode.com/problems/insert-interval,,
-113,2 - Secondary patterns (2-star),Intervals,150,Todo,,435,Non-overlapping Intervals,Medium,,,https://leetcode.com/problems/non-overlapping-intervals,,
-114,2 - Secondary patterns (2-star),Intervals,bank,Todo,Yes,452,Minimum Number of Arrows to Burst Balloons,Medium,61.7%,37.5%,https://leetcode.com/problems/minimum-number-of-arrows-to-burst-balloons,,
-115,2 - Secondary patterns (2-star),Intervals,bank,Todo,,1288,Remove Covered Intervals,Medium,60.0%,37.5%,https://leetcode.com/problems/remove-covered-intervals,,
-116,2 - Secondary patterns (2-star),Topological Sort,both,Todo,Yes,207,Course Schedule,Medium,51.8%,37.5%,https://leetcode.com/problems/course-schedule,,
-117,2 - Secondary patterns (2-star),Topological Sort,150,Todo,Yes,210,Course Schedule II,Medium,,,https://leetcode.com/problems/course-schedule-ii,,
-118,2 - Secondary patterns (2-star),Dijkstra,bank,Todo,Yes,743,Network Delay Time,Medium,61.0%,37.5%,https://leetcode.com/problems/network-delay-time,,
-119,2 - Secondary patterns (2-star),Dijkstra,bank,Todo,,1631,Path With Minimum Effort,Medium,63.6%,37.5%,https://leetcode.com/problems/path-with-minimum-effort,,
-120,2 - Secondary patterns (2-star),Dijkstra,bank,Todo,,2812,Find the Safest Path in a Grid,Medium,57.2%,37.5%,https://leetcode.com/problems/find-the-safest-path-in-a-grid,,
-121,2 - Secondary patterns (2-star),Dijkstra,bank,Todo,,3286,Find a Safe Walk Through a Grid,Medium,55.3%,37.5%,https://leetcode.com/problems/find-a-safe-walk-through-a-grid,,
-122,2 - Secondary patterns (2-star),Union-Find,150,Todo,,261,Graph Valid Tree,Medium,,,https://leetcode.com/problems/graph-valid-tree,,
-123,2 - Secondary patterns (2-star),Union-Find,150,Todo,,323,Number of Connected Components in an Undirected Graph,Medium,,,https://leetcode.com/problems/number-of-connected-components-in-an-undirected-graph,,
-124,2 - Secondary patterns (2-star),Union-Find,bank,Todo,,128,Longest Consecutive Sequence,Medium,47.2%,62.5%,https://leetcode.com/problems/longest-consecutive-sequence,,
-125,2 - Secondary patterns (2-star),Union-Find,bank,Todo,,2492,Minimum Score of a Path Between Two Cities,Medium,66.2%,37.5%,https://leetcode.com/problems/minimum-score-of-a-path-between-two-cities,,
-126,2 - Secondary patterns (2-star),Union-Find,bank,Todo,,3532,Path Existence Queries in a Graph I,Medium,70.7%,37.5%,https://leetcode.com/problems/path-existence-queries-in-a-graph-i,,
+,Done - already solved,Sliding Window,both,Solved,Yes,3,Longest Substring Without Repeating Characters,Medium,39.4%,75.0%,https://leetcode.com/problems/longest-substring-without-repeating-characters,longest-substring-without-duplicates,
+,Done - already solved,Sliding Window,both,Solved,Yes,424,Longest Repeating Character Replacement,Medium,60.1%,37.5%,https://leetcode.com/problems/longest-repeating-character-replacement,longest-repeating-substring-with-replacement,
+40,2 - Depth: must-solve Easy/Medium,Sliding Window,150,Todo,Yes,567,Permutation in String,Medium,,,https://leetcode.com/problems/permutation-in-string,,
+41,2 - Depth: must-solve Easy/Medium,Sliding Window,bank,Todo,Yes,904,Fruit Into Baskets,Medium,51.7%,50.0%,https://leetcode.com/problems/fruit-into-baskets,,
+42,2 - Depth: must-solve Easy/Medium,Sliding Window,bank,Todo,Yes,1004,Max Consecutive Ones III,Medium,68.0%,37.5%,https://leetcode.com/problems/max-consecutive-ones-iii,,
+,Done - already solved,Two Pointers,bank,Solved,Yes,26,Remove Duplicates from Sorted Array,Easy,63.2%,37.5%,https://leetcode.com/problems/remove-duplicates-from-sorted-array,remove-duplicates-from-sorted-array,"Solved first attempt, clean"
+,Done - already solved,Two Pointers,both,Solved,Yes,11,Container With Most Water,Medium,60.4%,62.5%,https://leetcode.com/problems/container-with-most-water,max-water-container,Solved first attempt. Dead vars max_h/max_w
+,Done - already solved,Two Pointers,both,Solved,Yes,15,3Sum,Medium,39.4%,62.5%,https://leetcode.com/problems/3sum,three-integer-sum,Solved. Correct dedup on both i and j; loop bound len-1 could be len-2 (harmless)
+43,2 - Depth: must-solve Easy/Medium,Two Pointers,bank,Todo,Yes,18,4Sum,Medium,41.1%,37.5%,https://leetcode.com/problems/4sum,,
+44,2 - Depth: must-solve Easy/Medium,Two Pointers,bank,Todo,Yes,167,Two Sum II - Input Array Is Sorted,Medium,65.4%,37.5%,https://leetcode.com/problems/two-sum-ii-input-array-is-sorted,,
+,Done - already solved,Binary Search,both,Solved,Yes,704,Binary Search,Easy,61.1%,37.5%,https://leetcode.com/problems/binary-search,binary-search,
+45,2 - Depth: must-solve Easy/Medium,Binary Search,bank,Todo,Yes,35,Search Insert Position,Easy,51.7%,37.5%,https://leetcode.com/problems/search-insert-position,,
+,Done - already solved,Binary Search,both,Solved,Yes,33,Search in Rotated Sorted Array,Medium,45.2%,50.0%,https://leetcode.com/problems/search-in-rotated-sorted-array,find-target-in-rotated-sorted-array,
+,Done - already solved,Binary Search,150,Solved,Yes,153,Find Minimum in Rotated Sorted Array,Medium,,,https://leetcode.com/problems/find-minimum-in-rotated-sorted-array,find-minimum-in-rotated-sorted-array,Solved before this plan started (7 submissions); row was added as Todo by mistake
+,Done - already solved,Binary Search,both,Solved,Yes,875,Koko Eating Bananas,Medium,50.2%,50.0%,https://leetcode.com/problems/koko-eating-bananas,eating-bananas,
+46,2 - Depth: must-solve Easy/Medium,Greedy,both,Todo,Yes,45,Jump Game II,Medium,43.1%,37.5%,https://leetcode.com/problems/jump-game-ii,,
+47,2 - Depth: must-solve Easy/Medium,Greedy,both,Todo,Yes,55,Jump Game,Medium,41.2%,37.5%,https://leetcode.com/problems/jump-game,,
+48,2 - Depth: must-solve Easy/Medium,Bit Manipulation,150,Todo,Yes,136,Single Number,Easy,,,https://leetcode.com/problems/single-number,,
+,Done - already solved,Bit Manipulation,both,Solved,Yes,191,Number of 1 Bits,Easy,77.1%,37.5%,https://leetcode.com/problems/number-of-1-bits,number-of-one-bits,
+49,2 - Depth: must-solve Easy/Medium,Bit Manipulation,150,Todo,Yes,338,Counting Bits,Easy,,,https://leetcode.com/problems/counting-bits,,
+50,2 - Depth: must-solve Easy/Medium,Bit Manipulation,bank,Todo,Yes,137,Single Number II,Medium,67.4%,37.5%,https://leetcode.com/problems/single-number-ii,,
+51,"3 - Depth: rest of the 150, Easy/Medium",Backtracking,both,Todo,,22,Generate Parentheses,Medium,78.9%,37.5%,https://leetcode.com/problems/generate-parentheses,,Zero backtracking coverage in your repo
+52,"3 - Depth: rest of the 150, Easy/Medium",Dynamic Programming,both,Todo,,5,Longest Palindromic Substring,Medium,38.2%,50.0%,https://leetcode.com/problems/longest-palindromic-substring,,Zero DP coverage in your repo - 27 DP problems in this list
+53,"3 - Depth: rest of the 150, Easy/Medium",Dynamic Programming,both,Todo,,53,Maximum Subarray,Medium,53.5%,50.0%,https://leetcode.com/problems/maximum-subarray,,Zero DP coverage in your repo - 27 DP problems in this list
+54,"3 - Depth: rest of the 150, Easy/Medium",Dynamic Programming,150,Todo,,139,Word Break,Medium,,,https://leetcode.com/problems/word-break,,
+55,"3 - Depth: rest of the 150, Easy/Medium",Dynamic Programming,both,Todo,,152,Maximum Product Subarray,Medium,36.7%,37.5%,https://leetcode.com/problems/maximum-product-subarray,,Zero DP coverage in your repo - 27 DP problems in this list
+56,"3 - Depth: rest of the 150, Easy/Medium",Dynamic Programming,150,Todo,,221,Maximal Square,Medium,,,https://leetcode.com/problems/maximal-square,,
+57,"3 - Depth: rest of the 150, Easy/Medium",Dynamic Programming,150,Todo,,377,Combination Sum IV,Medium,,,https://leetcode.com/problems/combination-sum-iv,,
+58,"3 - Depth: rest of the 150, Easy/Medium",Dynamic Programming,150,Todo,,516,Longest Palindromic Subsequence,Medium,,,https://leetcode.com/problems/longest-palindromic-subsequence,,
+59,"3 - Depth: rest of the 150, Easy/Medium",Dynamic Programming,150,Todo,,647,Palindromic Substrings,Medium,,,https://leetcode.com/problems/palindromic-substrings,,
+60,"3 - Depth: rest of the 150, Easy/Medium",Intervals,150,Todo,,252,Meeting Rooms,Easy,,,https://leetcode.com/problems/meeting-rooms,,
+61,"3 - Depth: rest of the 150, Easy/Medium",Intervals,150,Todo,,57,Insert Interval,Medium,,,https://leetcode.com/problems/insert-interval,,
+62,"3 - Depth: rest of the 150, Easy/Medium",Intervals,150,Todo,,435,Non-overlapping Intervals,Medium,,,https://leetcode.com/problems/non-overlapping-intervals,,
+63,"3 - Depth: rest of the 150, Easy/Medium",Monotonic Stack,150,Todo,,853,Car Fleet,Medium,,,https://leetcode.com/problems/car-fleet,,
+64,"3 - Depth: rest of the 150, Easy/Medium",Union-Find,150,Todo,,261,Graph Valid Tree,Medium,,,https://leetcode.com/problems/graph-valid-tree,,
+65,"3 - Depth: rest of the 150, Easy/Medium",Graph DFS & BFS,150,Todo,,130,Surrounded Regions,Medium,,,https://leetcode.com/problems/surrounded-regions,,
+66,"3 - Depth: rest of the 150, Easy/Medium",Graph DFS & BFS,both,Todo,,417,Pacific Atlantic Water Flow,Medium,61.2%,37.5%,https://leetcode.com/problems/pacific-atlantic-water-flow,,Zero graph coverage in your repo
+,Done - already solved,Graph DFS & BFS,both,Solved,,695,Max Area of Island,Medium,74.1%,37.5%,https://leetcode.com/problems/max-area-of-island,max-area-of-island,Solved. dfs returns 1+sum of neighbours; dead `count = 0` in the loop
+67,"3 - Depth: rest of the 150, Easy/Medium",Prefix Sum,both,Todo,,238,Product of Array Except Self,Medium,69.1%,37.5%,https://leetcode.com/problems/product-of-array-except-self,,
+,Done - already solved,Binary Tree / DFS,both,Solved,,100,Same Tree,Easy,67.5%,37.5%,https://leetcode.com/problems/same-tree,same-binary-tree,Solved. Canonical multi-tree recursion
+,Done - already solved,Binary Tree / DFS,150,Solved,,572,Subtree of Another Tree,Easy,,,https://leetcode.com/problems/subtree-of-another-tree,subtree-of-a-binary-tree,"Solved. isSubtree + sameTree composition, O(n*m)"
+68,"3 - Depth: rest of the 150, Easy/Medium",Binary Tree / DFS,150,Todo,,105,Construct Binary Tree from Preorder and Inorder Traversal,Medium,,,https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal,,
+69,"3 - Depth: rest of the 150, Easy/Medium",Binary Tree / DFS,150,Todo,,173,Binary Search Tree Iterator,Medium,,,https://leetcode.com/problems/binary-search-tree-iterator,,
+,Done - already solved,Binary Tree / DFS,extra,Solved,,199,Binary Tree Right Side View,Medium,,,https://leetcode.com/problems/binary-tree-right-side-view,binary-tree-right-side-view,"Solved first attempt, canonical BFS shape"
+70,"3 - Depth: rest of the 150, Easy/Medium",Binary Tree / DFS,150,Todo,,230,Kth Smallest Element in a BST,Medium,,,https://leetcode.com/problems/kth-smallest-element-in-a-bst,,
+,Done - already solved,Binary Tree / DFS,extra,Solved,,235,Lowest Common Ancestor of a BST,Medium,,,https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree,lowest-common-ancestor-in-binary-search-tree,"Solved iteratively, O(h) time O(1) space. NOTE: this is 235 (BST), not 236 (general binary tree) which is still Todo"
+,Done - already solved,Sliding Window,both,Solved,,121,Best Time to Buy and Sell Stock,Easy,57.0%,62.5%,https://leetcode.com/problems/best-time-to-buy-and-sell-stock,buy-and-sell-crypto,
+,Done - already solved,Two Pointers,both,Solved,,125,Valid Palindrome,Easy,53.7%,37.5%,https://leetcode.com/problems/valid-palindrome,is-palindrome,
+71,"3 - Depth: rest of the 150, Easy/Medium",Binary Search,both,Todo,,74,Search a 2D Matrix,Medium,54.3%,37.5%,https://leetcode.com/problems/search-a-2d-matrix,,
+72,"3 - Depth: rest of the 150, Easy/Medium",Binary Search,150,Todo,,981,Time Based Key-Value Store,Medium,,,https://leetcode.com/problems/time-based-key-value-store,,
 ,Done - already solved,Linked List,both,Solved,,21,Merge Two Sorted Lists,Easy,68.5%,62.5%,https://leetcode.com/problems/merge-two-sorted-lists,merge-two-sorted-linked-lists,
-127,2 - Secondary patterns (2-star),Linked List,150,Todo,,160,Intersection of Two Linked Lists,Easy,,,https://leetcode.com/problems/intersection-of-two-linked-lists,,
+73,"3 - Depth: rest of the 150, Easy/Medium",Linked List,150,Todo,,160,Intersection of Two Linked Lists,Easy,,,https://leetcode.com/problems/intersection-of-two-linked-lists,,
 ,Done - already solved,Linked List,both,Solved,,206,Reverse Linked List,Easy,80.8%,50.0%,https://leetcode.com/problems/reverse-linked-list,reverse-a-linked-list,
-128,2 - Secondary patterns (2-star),Linked List,both,Todo,,2,Add Two Numbers,Medium,48.8%,75.0%,https://leetcode.com/problems/add-two-numbers,,Freq 75%
-129,2 - Secondary patterns (2-star),Linked List,both,Todo,,19,Remove Nth Node From End of List,Medium,52.0%,37.5%,https://leetcode.com/problems/remove-nth-node-from-end-of-list,,
+74,"3 - Depth: rest of the 150, Easy/Medium",Linked List,both,Todo,,2,Add Two Numbers,Medium,48.8%,75.0%,https://leetcode.com/problems/add-two-numbers,,Freq 75%
+75,"3 - Depth: rest of the 150, Easy/Medium",Linked List,both,Todo,,19,Remove Nth Node From End of List,Medium,52.0%,37.5%,https://leetcode.com/problems/remove-nth-node-from-end-of-list,,
 ,Done - already solved,Linked List,both,Solved,,138,Copy List with Random Pointer,Medium,63.3%,37.5%,https://leetcode.com/problems/copy-list-with-random-pointer,copy-linked-list-with-random-pointer,
-130,2 - Secondary patterns (2-star),Linked List,150,Todo,,143,Reorder List,Medium,,,https://leetcode.com/problems/reorder-list,,
-131,2 - Secondary patterns (2-star),Linked List,bank,Todo,,148,Sort List,Medium,64.8%,37.5%,https://leetcode.com/problems/sort-list,,
-132,2 - Secondary patterns (2-star),Linked List,bank,Todo,,237,Delete Node in a Linked List,Medium,84.1%,37.5%,https://leetcode.com/problems/delete-node-in-a-linked-list,,
-133,2 - Secondary patterns (2-star),Linked List,bank,Todo,,2095,Delete the Middle Node of a Linked List,Medium,60.9%,37.5%,https://leetcode.com/problems/delete-the-middle-node-of-a-linked-list,,
+76,"3 - Depth: rest of the 150, Easy/Medium",Linked List,150,Todo,,143,Reorder List,Medium,,,https://leetcode.com/problems/reorder-list,,
+,Done - already solved,Stack,both,Solved,,20,Valid Parentheses,Easy,44.5%,62.5%,https://leetcode.com/problems/valid-parentheses,validate-parentheses,
+77,"3 - Depth: rest of the 150, Easy/Medium",Stack,both,Todo,,150,Evaluate Reverse Polish Notation,Medium,58.2%,37.5%,https://leetcode.com/problems/evaluate-reverse-polish-notation,,
+78,"3 - Depth: rest of the 150, Easy/Medium",Stack,150,Todo,,155,Min Stack,Medium,,,https://leetcode.com/problems/min-stack,,
+79,"3 - Depth: rest of the 150, Easy/Medium",Stack,150,Todo,,227,Basic Calculator II,Medium,,,https://leetcode.com/problems/basic-calculator-ii,,
+80,"3 - Depth: rest of the 150, Easy/Medium",Greedy,150,Todo,,134,Gas Station,Medium,,,https://leetcode.com/problems/gas-station,,
+81,"3 - Depth: rest of the 150, Easy/Medium",Greedy,150,Todo,,846,Hand of Straights,Medium,,,https://leetcode.com/problems/hand-of-straights,,
 ,Done - already solved,Design,both,Solved,,146,LRU Cache,Medium,47.6%,50.0%,https://leetcode.com/problems/lru-cache,lru-cache,
-134,2 - Secondary patterns (2-star),Design,150,Todo,,355,Design Twitter,Medium,,,https://leetcode.com/problems/design-twitter,,
-,Done - already solved,Design,bank,Solved,,380,Insert Delete GetRandom O(1),Medium,55.4%,37.5%,https://leetcode.com/problems/insert-delete-getrandom-o1,insert-delete-getrandom-o1,
+82,"3 - Depth: rest of the 150, Easy/Medium",Design,150,Todo,,355,Design Twitter,Medium,,,https://leetcode.com/problems/design-twitter,,
 ,Done - already solved,Hashing / Arrays,both,Solved,,1,Two Sum,Easy,57.8%,100.0%,https://leetcode.com/problems/two-sum,two-integer-sum,
 ,Done - already solved,Hashing / Arrays,both,Solved,,217,Contains Duplicate,Easy,64.5%,50.0%,https://leetcode.com/problems/contains-duplicate,duplicate-integer,
 ,Done - already solved,Hashing / Arrays,both,Solved,,242,Valid Anagram,Easy,68.3%,50.0%,https://leetcode.com/problems/valid-anagram,is-anagram,
+83,"3 - Depth: rest of the 150, Easy/Medium",Divide & Conquer / Sorting,both,Todo,,50,"Pow(x, n)",Medium,38.9%,62.5%,https://leetcode.com/problems/powx-n,,
+84,"3 - Depth: rest of the 150, Easy/Medium",Bit Manipulation,150,Todo,,190,Reverse Bits,Easy,,,https://leetcode.com/problems/reverse-bits,,
+85,"3 - Depth: rest of the 150, Easy/Medium",Bit Manipulation,both,Todo,,268,Missing Number,Easy,72.3%,50.0%,https://leetcode.com/problems/missing-number,,
+86,"3 - Depth: rest of the 150, Easy/Medium",Bit Manipulation,both,Todo,,371,Sum of Two Integers,Medium,55.8%,37.5%,https://leetcode.com/problems/sum-of-two-integers,,
+87,"3 - Depth: rest of the 150, Easy/Medium",Matrix Manipulation,both,Todo,,48,Rotate Image,Medium,80.4%,50.0%,https://leetcode.com/problems/rotate-image,,
+88,"3 - Depth: rest of the 150, Easy/Medium",Matrix Manipulation,both,Todo,,54,Spiral Matrix,Medium,57.2%,50.0%,https://leetcode.com/problems/spiral-matrix,,
+89,"3 - Depth: rest of the 150, Easy/Medium",Matrix Manipulation,both,Todo,,73,Set Matrix Zeroes,Medium,63.3%,37.5%,https://leetcode.com/problems/set-matrix-zeroes,,
+90,"3 - Depth: rest of the 150, Easy/Medium",String / Math Implementation,150,Todo,,66,Plus One,Easy,,,https://leetcode.com/problems/plus-one,,
+91,"3 - Depth: rest of the 150, Easy/Medium",String / Math Implementation,150,Todo,,43,Multiply Strings,Medium,,,https://leetcode.com/problems/multiply-strings,,
+92,"3 - Depth: rest of the 150, Easy/Medium",String / Math Implementation,both,Todo,,189,Rotate Array,Medium,45.2%,62.5%,https://leetcode.com/problems/rotate-array,,
+93,4 - Hard must-solves,Backtracking,both,Todo,Yes,51,N-Queens,Hard,76.0%,50.0%,https://leetcode.com/problems/n-queens,,Interview-grade hard; attempt only after the Phase 1/2 block it extends
+94,4 - Hard must-solves,Monotonic Stack,both,Todo,Yes,42,Trapping Rain Water,Hard,67.7%,75.0%,https://leetcode.com/problems/trapping-rain-water,,Interview-grade hard; attempt only after the Phase 1/2 block it extends
+95,4 - Hard must-solves,Monotonic Stack,both,Todo,Yes,84,Largest Rectangle in Histogram,Hard,50.3%,50.0%,https://leetcode.com/problems/largest-rectangle-in-histogram,,Interview-grade hard; attempt only after the Phase 1/2 block it extends
+96,4 - Hard must-solves,Monotonic Stack,150,Todo,Yes,85,Maximal Rectangle,Hard,,,https://leetcode.com/problems/maximal-rectangle,,
+97,4 - Hard must-solves,Monotonic Stack,150,Todo,Yes,239,Sliding Window Maximum,Hard,,,https://leetcode.com/problems/sliding-window-maximum,,
+98,4 - Hard must-solves,Heap / Priority Queue,150,Todo,Yes,23,Merge k Sorted Lists,Hard,,,https://leetcode.com/problems/merge-k-sorted-lists,,
+99,4 - Hard must-solves,Heap / Priority Queue,both,Todo,Yes,295,Find Median from Data Stream,Hard,54.7%,37.5%,https://leetcode.com/problems/find-median-from-data-stream,,Interview-grade hard; attempt only after the Phase 1/2 block it extends
+100,4 - Hard must-solves,Trie / Prefix,150,Todo,Yes,212,Word Search II,Hard,,,https://leetcode.com/problems/word-search-ii,,
+101,4 - Hard must-solves,Topological Sort,150,Todo,Yes,269,Alien Dictionary,Hard,,,https://leetcode.com/problems/alien-dictionary,,
+102,4 - Hard must-solves,Graph DFS & BFS,150,Todo,Yes,127,Word Ladder,Hard,,,https://leetcode.com/problems/word-ladder,,
+103,4 - Hard must-solves,Binary Tree / DFS,150,Todo,Yes,124,Binary Tree Maximum Path Sum,Hard,,,https://leetcode.com/problems/binary-tree-maximum-path-sum,,
+104,4 - Hard must-solves,Binary Tree / DFS,150,Todo,Yes,297,Serialize and Deserialize Binary Tree,Hard,,,https://leetcode.com/problems/serialize-and-deserialize-binary-tree,,
+105,4 - Hard must-solves,Sliding Window,both,Todo,Yes,76,Minimum Window Substring,Hard,47.9%,37.5%,https://leetcode.com/problems/minimum-window-substring,,Interview-grade hard; attempt only after the Phase 1/2 block it extends
+106,4 - Hard must-solves,Binary Search,bank,Todo,Yes,410,Split Array Largest Sum,Hard,60.9%,50.0%,https://leetcode.com/problems/split-array-largest-sum,,Interview-grade hard; attempt only after the Phase 1/2 block it extends
+107,5 - Remaining,Backtracking,150,Todo,,52,N-Queens II,Hard,,,https://leetcode.com/problems/n-queens-ii,,
+108,5 - Remaining,Dynamic Programming,bank,Todo,,509,Fibonacci Number,Easy,74.3%,37.5%,https://leetcode.com/problems/fibonacci-number,,Zero DP coverage in your repo - 27 DP problems in this list
+109,5 - Remaining,Dynamic Programming,bank,Todo,,96,Unique Binary Search Trees,Medium,63.9%,37.5%,https://leetcode.com/problems/unique-binary-search-trees,,Zero DP coverage in your repo - 27 DP problems in this list
+110,5 - Remaining,Dynamic Programming,bank,Todo,,343,Integer Break,Medium,62.5%,37.5%,https://leetcode.com/problems/integer-break,,Zero DP coverage in your repo - 27 DP problems in this list
+111,5 - Remaining,Dynamic Programming,bank,Todo,,368,Largest Divisible Subset,Medium,49.9%,37.5%,https://leetcode.com/problems/largest-divisible-subset,,Zero DP coverage in your repo - 27 DP problems in this list
+112,5 - Remaining,Dynamic Programming,bank,Todo,,918,Maximum Sum Circular Subarray,Medium,50.7%,37.5%,https://leetcode.com/problems/maximum-sum-circular-subarray,,Zero DP coverage in your repo - 27 DP problems in this list
+113,5 - Remaining,Dynamic Programming,both,Todo,,10,Regular Expression Matching,Hard,31.2%,37.5%,https://leetcode.com/problems/regular-expression-matching,,
+114,5 - Remaining,Dynamic Programming,150,Todo,,32,Longest Valid Parentheses,Hard,,,https://leetcode.com/problems/longest-valid-parentheses,,
+115,5 - Remaining,Dynamic Programming,150,Todo,,44,Wildcard Matching,Hard,,,https://leetcode.com/problems/wildcard-matching,,
+116,5 - Remaining,Dynamic Programming,both,Todo,,312,Burst Balloons,Hard,63.9%,37.5%,https://leetcode.com/problems/burst-balloons,,
+117,5 - Remaining,Dynamic Programming,bank,Todo,,403,Frog Jump,Hard,47.4%,37.5%,https://leetcode.com/problems/frog-jump,,
+118,5 - Remaining,Dynamic Programming,bank,Todo,,741,Cherry Pickup,Hard,39.9%,37.5%,https://leetcode.com/problems/cherry-pickup,,
+119,5 - Remaining,Dynamic Programming,bank,Todo,,1301,Number of Paths with Max Score,Hard,64.3%,37.5%,https://leetcode.com/problems/number-of-paths-with-max-score,,
+120,5 - Remaining,Dynamic Programming,bank,Todo,,1406,Stone Game III,Hard,63.4%,37.5%,https://leetcode.com/problems/stone-game-iii,,
+121,5 - Remaining,Dynamic Programming,bank,Todo,,2484,Count Palindromic Subsequences,Hard,41.5%,37.5%,https://leetcode.com/problems/count-palindromic-subsequences,,
+122,5 - Remaining,Intervals,bank,Todo,,1288,Remove Covered Intervals,Medium,60.0%,37.5%,https://leetcode.com/problems/remove-covered-intervals,,
+123,5 - Remaining,Monotonic Stack,bank,Todo,,907,Sum of Subarray Minimums,Medium,38.8%,37.5%,https://leetcode.com/problems/sum-of-subarray-minimums,,
+124,5 - Remaining,Monotonic Stack,bank,Todo,,1944,Number of Visible People in a Queue,Hard,73.3%,50.0%,https://leetcode.com/problems/number-of-visible-people-in-a-queue,,
+125,5 - Remaining,Heap / Priority Queue,bank,Todo,,1046,Last Stone Weight,Easy,66.6%,37.5%,https://leetcode.com/problems/last-stone-weight,,
+126,5 - Remaining,Heap / Priority Queue,bank,Todo,,2225,Find Players With Zero or One Losses,Medium,72.4%,37.5%,https://leetcode.com/problems/find-players-with-zero-or-one-losses,,
+127,5 - Remaining,Trie / Prefix,bank,Todo,,14,Longest Common Prefix,Easy,47.9%,62.5%,https://leetcode.com/problems/longest-common-prefix,,
+128,5 - Remaining,Trie / Prefix,bank,Todo,,3043,Find the Length of the Longest Common Prefix,Medium,62.3%,37.5%,https://leetcode.com/problems/find-the-length-of-the-longest-common-prefix,,
+129,5 - Remaining,Trie / Prefix,150,Todo,,336,Palindrome Pairs,Hard,,,https://leetcode.com/problems/palindrome-pairs,,
+130,5 - Remaining,Dijkstra,bank,Todo,,1631,Path With Minimum Effort,Medium,63.6%,37.5%,https://leetcode.com/problems/path-with-minimum-effort,,
+131,5 - Remaining,Dijkstra,bank,Todo,,2812,Find the Safest Path in a Grid,Medium,57.2%,37.5%,https://leetcode.com/problems/find-the-safest-path-in-a-grid,,
+132,5 - Remaining,Dijkstra,bank,Todo,,3286,Find a Safe Walk Through a Grid,Medium,55.3%,37.5%,https://leetcode.com/problems/find-a-safe-walk-through-a-grid,,
+133,5 - Remaining,Union-Find,bank,Todo,,128,Longest Consecutive Sequence,Medium,47.2%,62.5%,https://leetcode.com/problems/longest-consecutive-sequence,,
+134,5 - Remaining,Union-Find,bank,Todo,,2492,Minimum Score of a Path Between Two Cities,Medium,66.2%,37.5%,https://leetcode.com/problems/minimum-score-of-a-path-between-two-cities,,
+135,5 - Remaining,Union-Find,bank,Todo,,3532,Path Existence Queries in a Graph I,Medium,70.7%,37.5%,https://leetcode.com/problems/path-existence-queries-in-a-graph-i,,
+136,5 - Remaining,Union-Find,bank,Todo,,2421,Number of Good Paths,Hard,56.5%,37.5%,https://leetcode.com/problems/number-of-good-paths,,
+137,5 - Remaining,Union-Find,bank,Todo,,3534,Path Existence Queries in a Graph II,Hard,64.6%,37.5%,https://leetcode.com/problems/path-existence-queries-in-a-graph-ii,,
+138,5 - Remaining,Graph DFS & BFS,150,Todo,,126,Word Ladder II,Hard,,,https://leetcode.com/problems/word-ladder-ii,,
+139,5 - Remaining,Graph DFS & BFS,bank,Todo,,332,Reconstruct Itinerary,Hard,44.7%,37.5%,https://leetcode.com/problems/reconstruct-itinerary,,
+140,5 - Remaining,Fast & Slow Pointers,bank,Todo,,457,Circular Array Loop,Medium,37.8%,37.5%,https://leetcode.com/problems/circular-array-loop,,
+141,5 - Remaining,Prefix Sum,bank,Todo,,1480,Running Sum of 1d Array,Easy,87.0%,37.5%,https://leetcode.com/problems/running-sum-of-1d-array,,
+142,5 - Remaining,Prefix Sum,bank,Todo,,1732,Find the Highest Altitude,Easy,84.7%,50.0%,https://leetcode.com/problems/find-the-highest-altitude,,
+143,5 - Remaining,Prefix Sum,bank,Todo,,974,Subarray Sums Divisible by K,Medium,56.5%,37.5%,https://leetcode.com/problems/subarray-sums-divisible-by-k,,
+144,5 - Remaining,Prefix Sum,bank,Todo,,3737,Count Subarrays With Majority Element I,Medium,75.7%,37.5%,https://leetcode.com/problems/count-subarrays-with-majority-element-i,,
+,Done - already solved,Binary Tree / DFS,bank,Solved,,94,Binary Tree Inorder Traversal,Easy,80.3%,37.5%,https://leetcode.com/problems/binary-tree-inorder-traversal,binary-tree-inorder-traversal,Solved recursive AND iterative (submission-3 stack version is textbook)
+145,5 - Remaining,Binary Tree / DFS,bank,Todo,,101,Symmetric Tree,Easy,61.6%,37.5%,https://leetcode.com/problems/symmetric-tree,,Zero tree coverage in your repo - highest-leverage gap
+146,5 - Remaining,Binary Tree / DFS,bank,Todo,,108,Convert Sorted Array to Binary Search Tree,Easy,75.8%,37.5%,https://leetcode.com/problems/convert-sorted-array-to-binary-search-tree,,Zero tree coverage in your repo - highest-leverage gap
+,Done - already solved,Binary Tree / DFS,bank,Solved,,110,Balanced Binary Tree,Easy,58.7%,37.5%,https://leetcode.com/problems/balanced-binary-tree,balanced-binary-tree,"Solved. submission-2 was the O(n^2) trap; submission-4 found the O(n) bottom-up [balanced,height]"
+147,5 - Remaining,Binary Tree / DFS,bank,Todo,,700,Search in a Binary Search Tree,Easy,82.9%,50.0%,https://leetcode.com/problems/search-in-a-binary-search-tree,,Zero tree coverage in your repo - highest-leverage gap
+148,5 - Remaining,Binary Tree / DFS,bank,Todo,,114,Flatten Binary Tree to Linked List,Medium,71.1%,37.5%,https://leetcode.com/problems/flatten-binary-tree-to-linked-list,,Zero tree coverage in your repo - highest-leverage gap
+149,5 - Remaining,Binary Tree / DFS,bank,Todo,,662,Maximum Width of Binary Tree,Medium,45.8%,37.5%,https://leetcode.com/problems/maximum-width-of-binary-tree,,Zero tree coverage in your repo - highest-leverage gap
+150,5 - Remaining,Binary Tree / DFS,bank,Todo,,863,All Nodes Distance K in Binary Tree,Medium,67.8%,37.5%,https://leetcode.com/problems/all-nodes-distance-k-in-binary-tree,,Zero tree coverage in your repo - highest-leverage gap
+151,5 - Remaining,Binary Tree / DFS,bank,Todo,,1110,Delete Nodes And Return Forest,Medium,72.5%,37.5%,https://leetcode.com/problems/delete-nodes-and-return-forest,,Zero tree coverage in your repo - highest-leverage gap
+152,5 - Remaining,Sliding Window,bank,Todo,,219,Contains Duplicate II,Easy,51.5%,37.5%,https://leetcode.com/problems/contains-duplicate-ii,,
+153,5 - Remaining,Sliding Window,bank,Todo,,485,Max Consecutive Ones,Easy,65.6%,50.0%,https://leetcode.com/problems/max-consecutive-ones,,
+154,5 - Remaining,Sliding Window,bank,Todo,,643,Maximum Average Subarray I,Easy,48.4%,37.5%,https://leetcode.com/problems/maximum-average-subarray-i,,
+155,5 - Remaining,Sliding Window,bank,Todo,,209,Minimum Size Subarray Sum,Medium,52.2%,50.0%,https://leetcode.com/problems/minimum-size-subarray-sum,,
+156,5 - Remaining,Sliding Window,bank,Todo,,1358,Number of Substrings Containing All Three Characters,Medium,74.4%,37.5%,https://leetcode.com/problems/number-of-substrings-containing-all-three-characters,,
+157,5 - Remaining,Sliding Window,bank,Todo,,1838,Frequency of the Most Frequent Element,Medium,45.0%,37.5%,https://leetcode.com/problems/frequency-of-the-most-frequent-element,,
+,Done - already solved,Two Pointers,bank,Solved,,27,Remove Element,Easy,62.1%,50.0%,https://leetcode.com/problems/remove-element,remove-element,
+,Done - already solved,Two Pointers,bank,Solved,,88,Merge Sorted Array,Easy,55.2%,50.0%,https://leetcode.com/problems/merge-sorted-array,merge-sorted-array,"Solved O(m) space (forward merge w/ copy). REDO: three-pointer fill-from-the-back, O(1) space"
+158,5 - Remaining,Two Pointers,bank,Todo,,345,Reverse Vowels of a String,Easy,61.7%,37.5%,https://leetcode.com/problems/reverse-vowels-of-a-string,,Did not sync on 2026-12-03 - likely not in the NeetCode catalogue; do on LeetCode and tell me
+,Done - already solved,Two Pointers,bank,Solved,,680,Valid Palindrome II,Easy,44.5%,37.5%,https://leetcode.com/problems/valid-palindrome-ii,valid-palindrome-ii,Solved. submission-3 and -5 identical; vestigial `removal` variable
+159,5 - Remaining,Two Pointers,bank,Todo,,16,3Sum Closest,Medium,48.9%,50.0%,https://leetcode.com/problems/3sum-closest,,
+160,5 - Remaining,Two Pointers,bank,Todo,,75,Sort Colors,Medium,70.0%,37.5%,https://leetcode.com/problems/sort-colors,,
+161,5 - Remaining,Two Pointers,bank,Todo,,80,Remove Duplicates from Sorted Array II,Medium,64.9%,37.5%,https://leetcode.com/problems/remove-duplicates-from-sorted-array-ii,,
+162,5 - Remaining,Two Pointers,bank,Todo,,443,String Compression,Medium,60.3%,37.5%,https://leetcode.com/problems/string-compression,,
+163,5 - Remaining,Binary Search,bank,Todo,,69,Sqrt(x),Easy,42.1%,62.5%,https://leetcode.com/problems/sqrtx,,
+164,5 - Remaining,Binary Search,bank,Todo,,278,First Bad Version,Easy,47.3%,37.5%,https://leetcode.com/problems/first-bad-version,,
+165,5 - Remaining,Binary Search,bank,Todo,,162,Find Peak Element,Medium,47.1%,37.5%,https://leetcode.com/problems/find-peak-element,,
+166,5 - Remaining,Binary Search,bank,Todo,,540,Single Element in a Sorted Array,Medium,59.3%,50.0%,https://leetcode.com/problems/single-element-in-a-sorted-array,,
+167,5 - Remaining,Binary Search,both,Todo,,4,Median of Two Sorted Arrays,Hard,47.0%,75.0%,https://leetcode.com/problems/median-of-two-sorted-arrays,,Interview-grade hard; attempt only after the Phase 1/2 block it extends
+168,5 - Remaining,Linked List,bank,Todo,,148,Sort List,Medium,64.8%,37.5%,https://leetcode.com/problems/sort-list,,
+169,5 - Remaining,Linked List,bank,Todo,,237,Delete Node in a Linked List,Medium,84.1%,37.5%,https://leetcode.com/problems/delete-node-in-a-linked-list,,
+170,5 - Remaining,Linked List,bank,Todo,,2095,Delete the Middle Node of a Linked List,Medium,60.9%,37.5%,https://leetcode.com/problems/delete-the-middle-node-of-a-linked-list,,
+171,5 - Remaining,Linked List,150,Todo,,25,Reverse Nodes in k-Group,Hard,,,https://leetcode.com/problems/reverse-nodes-in-k-group,,
+172,5 - Remaining,Stack,bank,Todo,,225,Implement Stack using Queues,Easy,70.4%,37.5%,https://leetcode.com/problems/implement-stack-using-queues,,
+173,5 - Remaining,Stack,bank,Todo,,1021,Remove Outermost Parentheses,Easy,87.3%,37.5%,https://leetcode.com/problems/remove-outermost-parentheses,,
+,Done - already solved,Stack,bank,Solved,,394,Decode String,Medium,62.9%,37.5%,https://leetcode.com/problems/decode-string,decode-string,
+174,5 - Remaining,Greedy,bank,Todo,,605,Can Place Flowers,Easy,29.2%,37.5%,https://leetcode.com/problems/can-place-flowers,,"Acceptance 29.2% - lowest in the list, edge cases bite"
+175,5 - Remaining,Greedy,bank,Todo,,1502,Can Make Arithmetic Progression From Sequence,Easy,68.8%,37.5%,https://leetcode.com/problems/can-make-arithmetic-progression-from-sequence,,
+176,5 - Remaining,Greedy,bank,Todo,,122,Best Time to Buy and Sell Stock II,Medium,71.3%,50.0%,https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii,,
+177,5 - Remaining,Greedy,bank,Todo,,1589,Maximum Sum Obtained of Any Permutation,Medium,41.2%,37.5%,https://leetcode.com/problems/maximum-sum-obtained-of-any-permutation,,
+178,5 - Remaining,Greedy,bank,Todo,,1846,Maximum Element After Decreasing and Rearranging,Medium,69.1%,37.5%,https://leetcode.com/problems/maximum-element-after-decreasing-and-rearranging,,
+179,5 - Remaining,Greedy,bank,Todo,,135,Candy,Hard,48.8%,37.5%,https://leetcode.com/problems/candy,,
+,Done - already solved,Design,bank,Solved,,380,Insert Delete GetRandom O(1),Medium,55.4%,37.5%,https://leetcode.com/problems/insert-delete-getrandom-o1,insert-delete-getrandom-o1,
 ,Done - already solved,Hashing / Arrays,bank,Solved,,169,Majority Element,Easy,66.4%,62.5%,https://leetcode.com/problems/majority-element,majority-element,
-135,2 - Secondary patterns (2-star),Hashing / Arrays,bank,Todo,,205,Isomorphic Strings,Easy,48.7%,37.5%,https://leetcode.com/problems/isomorphic-strings,,
-136,2 - Secondary patterns (2-star),Hashing / Arrays,bank,Todo,,228,Summary Ranges,Easy,54.4%,37.5%,https://leetcode.com/problems/summary-ranges,,
-137,2 - Secondary patterns (2-star),Hashing / Arrays,bank,Todo,,290,Word Pattern,Easy,44.3%,37.5%,https://leetcode.com/problems/word-pattern,,
-138,2 - Secondary patterns (2-star),Hashing / Arrays,bank,Todo,,1189,Maximum Number of Balloons,Easy,64.2%,37.5%,https://leetcode.com/problems/maximum-number-of-balloons,,
-139,2 - Secondary patterns (2-star),Hashing / Arrays,bank,Todo,,1979,Find Greatest Common Divisor of Array,Easy,80.1%,37.5%,https://leetcode.com/problems/find-greatest-common-divisor-of-array,,
+180,5 - Remaining,Hashing / Arrays,bank,Todo,,205,Isomorphic Strings,Easy,48.7%,37.5%,https://leetcode.com/problems/isomorphic-strings,,
+181,5 - Remaining,Hashing / Arrays,bank,Todo,,228,Summary Ranges,Easy,54.4%,37.5%,https://leetcode.com/problems/summary-ranges,,
+182,5 - Remaining,Hashing / Arrays,bank,Todo,,290,Word Pattern,Easy,44.3%,37.5%,https://leetcode.com/problems/word-pattern,,
+183,5 - Remaining,Hashing / Arrays,bank,Todo,,1189,Maximum Number of Balloons,Easy,64.2%,37.5%,https://leetcode.com/problems/maximum-number-of-balloons,,
+184,5 - Remaining,Hashing / Arrays,bank,Todo,,1979,Find Greatest Common Divisor of Array,Easy,80.1%,37.5%,https://leetcode.com/problems/find-greatest-common-divisor-of-array,,
 ,Done - already solved,Hashing / Arrays,bank,Solved,,49,Group Anagrams,Medium,72.9%,37.5%,https://leetcode.com/problems/group-anagrams,anagram-groups,
-140,2 - Secondary patterns (2-star),Hashing / Arrays,bank,Todo,,299,Bulls and Cows,Medium,52.7%,37.5%,https://leetcode.com/problems/bulls-and-cows,,
-141,2 - Secondary patterns (2-star),Hashing / Arrays,bank,Todo,,2150,Find All Lonely Numbers in the Array,Medium,63.6%,37.5%,https://leetcode.com/problems/find-all-lonely-numbers-in-the-array,,
-142,3 - Hard extensions of core patterns,Sliding Window,both,Todo,Yes,76,Minimum Window Substring,Hard,47.9%,37.5%,https://leetcode.com/problems/minimum-window-substring,,Interview-grade hard; attempt only after the Phase 1/2 block it extends
-143,3 - Hard extensions of core patterns,Binary Search,both,Todo,,4,Median of Two Sorted Arrays,Hard,47.0%,75.0%,https://leetcode.com/problems/median-of-two-sorted-arrays,,Interview-grade hard; attempt only after the Phase 1/2 block it extends
-144,3 - Hard extensions of core patterns,Binary Search,bank,Todo,Yes,410,Split Array Largest Sum,Hard,60.9%,50.0%,https://leetcode.com/problems/split-array-largest-sum,,Interview-grade hard; attempt only after the Phase 1/2 block it extends
-145,3 - Hard extensions of core patterns,Binary Tree / DFS,150,Todo,Yes,124,Binary Tree Maximum Path Sum,Hard,,,https://leetcode.com/problems/binary-tree-maximum-path-sum,,
-146,3 - Hard extensions of core patterns,Binary Tree / DFS,150,Todo,Yes,297,Serialize and Deserialize Binary Tree,Hard,,,https://leetcode.com/problems/serialize-and-deserialize-binary-tree,,
-147,3 - Hard extensions of core patterns,Graph DFS & BFS,150,Todo,Yes,127,Word Ladder,Hard,,,https://leetcode.com/problems/word-ladder,,
-148,3 - Hard extensions of core patterns,Graph DFS & BFS,150,Todo,,126,Word Ladder II,Hard,,,https://leetcode.com/problems/word-ladder-ii,,
-149,3 - Hard extensions of core patterns,Graph DFS & BFS,bank,Todo,,332,Reconstruct Itinerary,Hard,44.7%,37.5%,https://leetcode.com/problems/reconstruct-itinerary,,
-150,3 - Hard extensions of core patterns,Backtracking,both,Todo,Yes,51,N-Queens,Hard,76.0%,50.0%,https://leetcode.com/problems/n-queens,,Interview-grade hard; attempt only after the Phase 1/2 block it extends
-151,3 - Hard extensions of core patterns,Backtracking,150,Todo,,52,N-Queens II,Hard,,,https://leetcode.com/problems/n-queens-ii,,
-152,3 - Hard extensions of core patterns,Dynamic Programming,both,Todo,,10,Regular Expression Matching,Hard,31.2%,37.5%,https://leetcode.com/problems/regular-expression-matching,,
-153,3 - Hard extensions of core patterns,Dynamic Programming,150,Todo,,32,Longest Valid Parentheses,Hard,,,https://leetcode.com/problems/longest-valid-parentheses,,
-154,3 - Hard extensions of core patterns,Dynamic Programming,150,Todo,,44,Wildcard Matching,Hard,,,https://leetcode.com/problems/wildcard-matching,,
-155,3 - Hard extensions of core patterns,Dynamic Programming,both,Todo,,312,Burst Balloons,Hard,63.9%,37.5%,https://leetcode.com/problems/burst-balloons,,
-156,3 - Hard extensions of core patterns,Dynamic Programming,bank,Todo,,403,Frog Jump,Hard,47.4%,37.5%,https://leetcode.com/problems/frog-jump,,
-157,3 - Hard extensions of core patterns,Dynamic Programming,bank,Todo,,741,Cherry Pickup,Hard,39.9%,37.5%,https://leetcode.com/problems/cherry-pickup,,
-158,3 - Hard extensions of core patterns,Dynamic Programming,bank,Todo,,1301,Number of Paths with Max Score,Hard,64.3%,37.5%,https://leetcode.com/problems/number-of-paths-with-max-score,,
-159,3 - Hard extensions of core patterns,Dynamic Programming,bank,Todo,,1406,Stone Game III,Hard,63.4%,37.5%,https://leetcode.com/problems/stone-game-iii,,
-160,3 - Hard extensions of core patterns,Dynamic Programming,bank,Todo,,2484,Count Palindromic Subsequences,Hard,41.5%,37.5%,https://leetcode.com/problems/count-palindromic-subsequences,,
-161,3 - Hard extensions of core patterns,Monotonic Stack,both,Todo,Yes,42,Trapping Rain Water,Hard,67.7%,75.0%,https://leetcode.com/problems/trapping-rain-water,,Interview-grade hard; attempt only after the Phase 1/2 block it extends
-162,3 - Hard extensions of core patterns,Monotonic Stack,both,Todo,Yes,84,Largest Rectangle in Histogram,Hard,50.3%,50.0%,https://leetcode.com/problems/largest-rectangle-in-histogram,,Interview-grade hard; attempt only after the Phase 1/2 block it extends
-163,3 - Hard extensions of core patterns,Monotonic Stack,150,Todo,Yes,85,Maximal Rectangle,Hard,,,https://leetcode.com/problems/maximal-rectangle,,
-164,3 - Hard extensions of core patterns,Monotonic Stack,150,Todo,Yes,239,Sliding Window Maximum,Hard,,,https://leetcode.com/problems/sliding-window-maximum,,
-165,3 - Hard extensions of core patterns,Monotonic Stack,bank,Todo,,1944,Number of Visible People in a Queue,Hard,73.3%,50.0%,https://leetcode.com/problems/number-of-visible-people-in-a-queue,,
-166,3 - Hard extensions of core patterns,Heap / Priority Queue,150,Todo,Yes,23,Merge k Sorted Lists,Hard,,,https://leetcode.com/problems/merge-k-sorted-lists,,
-167,3 - Hard extensions of core patterns,Heap / Priority Queue,both,Todo,Yes,295,Find Median from Data Stream,Hard,54.7%,37.5%,https://leetcode.com/problems/find-median-from-data-stream,,Interview-grade hard; attempt only after the Phase 1/2 block it extends
-168,3 - Hard extensions of core patterns,Trie / Prefix,150,Todo,Yes,212,Word Search II,Hard,,,https://leetcode.com/problems/word-search-ii,,
-169,3 - Hard extensions of core patterns,Trie / Prefix,150,Todo,,336,Palindrome Pairs,Hard,,,https://leetcode.com/problems/palindrome-pairs,,
-170,3 - Hard extensions of core patterns,Greedy,bank,Todo,,135,Candy,Hard,48.8%,37.5%,https://leetcode.com/problems/candy,,
-171,3 - Hard extensions of core patterns,Topological Sort,150,Todo,Yes,269,Alien Dictionary,Hard,,,https://leetcode.com/problems/alien-dictionary,,
-172,3 - Hard extensions of core patterns,Union-Find,bank,Todo,,2421,Number of Good Paths,Hard,56.5%,37.5%,https://leetcode.com/problems/number-of-good-paths,,
-173,3 - Hard extensions of core patterns,Union-Find,bank,Todo,,3534,Path Existence Queries in a Graph II,Hard,64.6%,37.5%,https://leetcode.com/problems/path-existence-queries-in-a-graph-ii,,
-174,3 - Hard extensions of core patterns,Linked List,150,Todo,,25,Reverse Nodes in k-Group,Hard,,,https://leetcode.com/problems/reverse-nodes-in-k-group,,
-175,4 - Supporting patterns & implementation,Divide & Conquer / Sorting,both,Todo,,50,"Pow(x, n)",Medium,38.9%,62.5%,https://leetcode.com/problems/powx-n,,
-176,4 - Supporting patterns & implementation,Divide & Conquer / Sorting,bank,Todo,,912,Sort an Array,Medium,55.9%,50.0%,https://leetcode.com/problems/sort-an-array,,
-177,4 - Supporting patterns & implementation,Divide & Conquer / Sorting,bank,Todo,,315,Count of Smaller Numbers After Self,Hard,43.8%,37.5%,https://leetcode.com/problems/count-of-smaller-numbers-after-self,,
-178,4 - Supporting patterns & implementation,Divide & Conquer / Sorting,bank,Todo,,493,Reverse Pairs,Hard,34.7%,37.5%,https://leetcode.com/problems/reverse-pairs,,
-179,4 - Supporting patterns & implementation,Bit Manipulation,150,Todo,Yes,136,Single Number,Easy,,,https://leetcode.com/problems/single-number,,
-,Done - already solved,Bit Manipulation,both,Solved,Yes,191,Number of 1 Bits,Easy,77.1%,37.5%,https://leetcode.com/problems/number-of-1-bits,number-of-one-bits,
-180,4 - Supporting patterns & implementation,Bit Manipulation,150,Todo,Yes,338,Counting Bits,Easy,,,https://leetcode.com/problems/counting-bits,,
-181,4 - Supporting patterns & implementation,Bit Manipulation,150,Todo,,190,Reverse Bits,Easy,,,https://leetcode.com/problems/reverse-bits,,
-182,4 - Supporting patterns & implementation,Bit Manipulation,both,Todo,,268,Missing Number,Easy,72.3%,50.0%,https://leetcode.com/problems/missing-number,,
-183,4 - Supporting patterns & implementation,Bit Manipulation,both,Todo,,371,Sum of Two Integers,Medium,55.8%,37.5%,https://leetcode.com/problems/sum-of-two-integers,,
-184,4 - Supporting patterns & implementation,Bit Manipulation,bank,Todo,Yes,137,Single Number II,Medium,67.4%,37.5%,https://leetcode.com/problems/single-number-ii,,
-185,4 - Supporting patterns & implementation,Matrix Manipulation,bank,Todo,,832,Flipping an Image,Easy,83.9%,37.5%,https://leetcode.com/problems/flipping-an-image,,
-186,4 - Supporting patterns & implementation,Matrix Manipulation,both,Todo,,48,Rotate Image,Medium,80.4%,50.0%,https://leetcode.com/problems/rotate-image,,
-187,4 - Supporting patterns & implementation,Matrix Manipulation,both,Todo,,54,Spiral Matrix,Medium,57.2%,50.0%,https://leetcode.com/problems/spiral-matrix,,
-188,4 - Supporting patterns & implementation,Matrix Manipulation,both,Todo,,73,Set Matrix Zeroes,Medium,63.3%,37.5%,https://leetcode.com/problems/set-matrix-zeroes,,
-189,4 - Supporting patterns & implementation,String / Math Implementation,150,Todo,,66,Plus One,Easy,,,https://leetcode.com/problems/plus-one,,
-190,4 - Supporting patterns & implementation,String / Math Implementation,bank,Todo,,9,Palindrome Number,Easy,60.7%,75.0%,https://leetcode.com/problems/palindrome-number,,"Freq 75% but trivial - fast win, do it in 5 min"
-191,4 - Supporting patterns & implementation,String / Math Implementation,bank,Todo,,13,Roman to Integer,Easy,66.8%,37.5%,https://leetcode.com/problems/roman-to-integer,,
-192,4 - Supporting patterns & implementation,String / Math Implementation,bank,Todo,,58,Length of Last Word,Easy,59.2%,50.0%,https://leetcode.com/problems/length-of-last-word,,
-193,4 - Supporting patterns & implementation,String / Math Implementation,bank,Todo,,67,Add Binary,Easy,58.3%,37.5%,https://leetcode.com/problems/add-binary,,
-194,4 - Supporting patterns & implementation,String / Math Implementation,bank,Todo,,1295,Find Numbers with Even Number of Digits,Easy,79.9%,37.5%,https://leetcode.com/problems/find-numbers-with-even-number-of-digits,,
-195,4 - Supporting patterns & implementation,String / Math Implementation,bank,Todo,,1768,Merge Strings Alternately,Easy,82.1%,50.0%,https://leetcode.com/problems/merge-strings-alternately,,
-196,4 - Supporting patterns & implementation,String / Math Implementation,150,Todo,,43,Multiply Strings,Medium,,,https://leetcode.com/problems/multiply-strings,,
-197,4 - Supporting patterns & implementation,String / Math Implementation,both,Todo,,189,Rotate Array,Medium,45.2%,62.5%,https://leetcode.com/problems/rotate-array,,
-198,4 - Supporting patterns & implementation,String / Math Implementation,bank,Todo,,7,Reverse Integer,Medium,32.1%,62.5%,https://leetcode.com/problems/reverse-integer,,
-199,4 - Supporting patterns & implementation,String / Math Implementation,bank,Todo,,8,String to Integer (atoi),Medium,21.3%,50.0%,https://leetcode.com/problems/string-to-integer-atoi,,"Acceptance 21.3% - pure edge-case parsing, low algorithmic value"
-200,4 - Supporting patterns & implementation,String / Math Implementation,bank,Todo,,31,Next Permutation,Medium,45.6%,37.5%,https://leetcode.com/problems/next-permutation,,
-201,4 - Supporting patterns & implementation,String / Math Implementation,bank,Todo,,38,Count and Say,Medium,63.3%,37.5%,https://leetcode.com/problems/count-and-say,,
-202,4 - Supporting patterns & implementation,String / Math Implementation,bank,Todo,,1344,Angle Between Hands of a Clock,Medium,69.7%,37.5%,https://leetcode.com/problems/angle-between-hands-of-a-clock,,
-203,4 - Supporting patterns & implementation,Array / In-place Hashing,both,Todo,,41,First Missing Positive,Hard,43.2%,37.5%,https://leetcode.com/problems/first-missing-positive,,
-204,4 - Supporting patterns & implementation,Hashing + Sorting,bank,Todo,,2007,Find Original Array From Doubled Array,Medium,40.9%,37.5%,https://leetcode.com/problems/find-original-array-from-doubled-array,,
-205,4 - Supporting patterns & implementation,Hashing + Sorting,bank,Todo,,3020,Find the Maximum Number of Elements in Subset,Medium,42.3%,37.5%,https://leetcode.com/problems/find-the-maximum-number-of-elements-in-subset,,
-206,5 - Low yield for this loop,Novelty / Low Signal,bank,Todo,,412,Fizz Buzz,Easy,75.7%,37.5%,https://leetcode.com/problems/fizz-buzz,,Near-zero interview signal - skip unless you want a warm-up
-207,5 - Low yield for this loop,Novelty / Low Signal,bank,Todo,,1929,Concatenation of Array,Easy,90.2%,50.0%,https://leetcode.com/problems/concatenation-of-array,,Near-zero interview signal - skip unless you want a warm-up
-208,5 - Low yield for this loop,Novelty / Low Signal,bank,Todo,,1967,Number of Strings That Appear as Substrings in Word,Easy,86.1%,37.5%,https://leetcode.com/problems/number-of-strings-that-appear-as-substrings-in-word,,Near-zero interview signal - skip unless you want a warm-up
-209,5 - Low yield for this loop,Novelty / Low Signal,bank,Todo,,2667,Create Hello World Function,Easy,81.9%,37.5%,https://leetcode.com/problems/create-hello-world-function,,Near-zero interview signal - skip unless you want a warm-up
-210,5 - Low yield for this loop,Novelty / Low Signal,bank,Todo,,2913,Subarrays Distinct Element Sum of Squares I,Easy,80.3%,37.5%,https://leetcode.com/problems/subarrays-distinct-element-sum-of-squares-i,,Near-zero interview signal - skip unless you want a warm-up
-211,5 - Low yield for this loop,Novelty / Low Signal,bank,Todo,,3754,Concatenate Non-Zero Digits and Multiply by Sum I,Easy,66.3%,37.5%,https://leetcode.com/problems/concatenate-non-zero-digits-and-multiply-by-sum-i,,Near-zero interview signal - skip unless you want a warm-up
-212,5 - Low yield for this loop,Niche Advanced,bank,Todo,,2407,Longest Increasing Subsequence II,Hard,26.4%,37.5%,https://leetcode.com/problems/longest-increasing-subsequence-ii,,Acceptance 26.4%
-213,5 - Low yield for this loop,Niche Advanced,bank,Todo,,3699,Number of ZigZag Arrays I,Hard,50.5%,50.0%,https://leetcode.com/problems/number-of-zigzag-arrays-i,,"Obscure - needs segment tree / counting DP, very unlikely in a Google loop"
-214,5 - Low yield for this loop,Niche Advanced,bank,Todo,,3700,Number of ZigZag Arrays II,Hard,67.6%,37.5%,https://leetcode.com/problems/number-of-zigzag-arrays-ii,,"Obscure - needs segment tree / counting DP, very unlikely in a Google loop"
-215,5 - Low yield for this loop,SQL,bank,Todo,,175,Combine Two Tables,Easy,79.7%,50.0%,https://leetcode.com/problems/combine-two-tables,,SQL - not asked in a standard Google SWE loop; skip unless your role is data-adjacent
-216,5 - Low yield for this loop,SQL,bank,Todo,,181,Employees Earning More Than Their Managers,Easy,73.5%,37.5%,https://leetcode.com/problems/employees-earning-more-than-their-managers,,SQL - not asked in a standard Google SWE loop; skip unless your role is data-adjacent
-217,5 - Low yield for this loop,SQL,bank,Todo,,183,Customers Who Never Order,Easy,72.0%,37.5%,https://leetcode.com/problems/customers-who-never-order,,SQL - not asked in a standard Google SWE loop; skip unless your role is data-adjacent
-218,5 - Low yield for this loop,SQL,bank,Todo,,196,Delete Duplicate Emails,Easy,66.3%,37.5%,https://leetcode.com/problems/delete-duplicate-emails,,SQL - not asked in a standard Google SWE loop; skip unless your role is data-adjacent
-219,5 - Low yield for this loop,SQL,bank,Todo,,197,Rising Temperature,Easy,51.6%,37.5%,https://leetcode.com/problems/rising-temperature,,SQL - not asked in a standard Google SWE loop; skip unless your role is data-adjacent
-220,5 - Low yield for this loop,SQL,bank,Todo,,584,Find Customer Referee,Easy,73.1%,37.5%,https://leetcode.com/problems/find-customer-referee,,SQL - not asked in a standard Google SWE loop; skip unless your role is data-adjacent
-221,5 - Low yield for this loop,SQL,bank,Todo,,1148,Article Views I,Easy,76.7%,37.5%,https://leetcode.com/problems/article-views-i,,SQL - not asked in a standard Google SWE loop; skip unless your role is data-adjacent
-222,5 - Low yield for this loop,SQL,bank,Todo,,1661,Average Time of Process per Machine,Easy,66.8%,37.5%,https://leetcode.com/problems/average-time-of-process-per-machine,,SQL - not asked in a standard Google SWE loop; skip unless your role is data-adjacent
-223,5 - Low yield for this loop,SQL,bank,Todo,,1757,Recyclable and Low Fat Products,Easy,88.6%,50.0%,https://leetcode.com/problems/recyclable-and-low-fat-products,,SQL - not asked in a standard Google SWE loop; skip unless your role is data-adjacent
-224,5 - Low yield for this loop,SQL,bank,Todo,,1795,Rearrange Products Table,Easy,85.5%,37.5%,https://leetcode.com/problems/rearrange-products-table,,SQL - not asked in a standard Google SWE loop; skip unless your role is data-adjacent
-225,5 - Low yield for this loop,SQL,bank,Todo,,176,Second Highest Salary,Medium,47.5%,37.5%,https://leetcode.com/problems/second-highest-salary,,SQL - not asked in a standard Google SWE loop; skip unless your role is data-adjacent
-226,5 - Low yield for this loop,SQL,bank,Todo,,180,Consecutive Numbers,Medium,48.8%,37.5%,https://leetcode.com/problems/consecutive-numbers,,SQL - not asked in a standard Google SWE loop; skip unless your role is data-adjacent
-227,5 - Low yield for this loop,SQL,bank,Todo,,1341,Movie Rating,Medium,43.8%,37.5%,https://leetcode.com/problems/movie-rating,,SQL - not asked in a standard Google SWE loop; skip unless your role is data-adjacent
-228,5 - Low yield for this loop,SQL,bank,Todo,,1907,Count Salary Categories,Medium,64.8%,37.5%,https://leetcode.com/problems/count-salary-categories,,SQL - not asked in a standard Google SWE loop; skip unless your role is data-adjacent
-,Done - already solved,Binary Tree / DFS,extra,Solved,,235,Lowest Common Ancestor of a BST,Medium,,,https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree,lowest-common-ancestor-in-binary-search-tree,"Solved iteratively, O(h) time O(1) space. NOTE: this is 235 (BST), not 236 (general binary tree) which is still Todo"
+185,5 - Remaining,Hashing / Arrays,bank,Todo,,299,Bulls and Cows,Medium,52.7%,37.5%,https://leetcode.com/problems/bulls-and-cows,,
+186,5 - Remaining,Hashing / Arrays,bank,Todo,,2150,Find All Lonely Numbers in the Array,Medium,63.6%,37.5%,https://leetcode.com/problems/find-all-lonely-numbers-in-the-array,,
+187,5 - Remaining,Divide & Conquer / Sorting,bank,Todo,,912,Sort an Array,Medium,55.9%,50.0%,https://leetcode.com/problems/sort-an-array,,
+188,5 - Remaining,Divide & Conquer / Sorting,bank,Todo,,315,Count of Smaller Numbers After Self,Hard,43.8%,37.5%,https://leetcode.com/problems/count-of-smaller-numbers-after-self,,
+189,5 - Remaining,Divide & Conquer / Sorting,bank,Todo,,493,Reverse Pairs,Hard,34.7%,37.5%,https://leetcode.com/problems/reverse-pairs,,
+190,5 - Remaining,Matrix Manipulation,bank,Todo,,832,Flipping an Image,Easy,83.9%,37.5%,https://leetcode.com/problems/flipping-an-image,,
+191,5 - Remaining,String / Math Implementation,bank,Todo,,9,Palindrome Number,Easy,60.7%,75.0%,https://leetcode.com/problems/palindrome-number,,"Freq 75% but trivial - fast win, do it in 5 min"
+192,5 - Remaining,String / Math Implementation,bank,Todo,,13,Roman to Integer,Easy,66.8%,37.5%,https://leetcode.com/problems/roman-to-integer,,
+193,5 - Remaining,String / Math Implementation,bank,Todo,,58,Length of Last Word,Easy,59.2%,50.0%,https://leetcode.com/problems/length-of-last-word,,
+194,5 - Remaining,String / Math Implementation,bank,Todo,,67,Add Binary,Easy,58.3%,37.5%,https://leetcode.com/problems/add-binary,,
+195,5 - Remaining,String / Math Implementation,bank,Todo,,1295,Find Numbers with Even Number of Digits,Easy,79.9%,37.5%,https://leetcode.com/problems/find-numbers-with-even-number-of-digits,,
+196,5 - Remaining,String / Math Implementation,bank,Todo,,1768,Merge Strings Alternately,Easy,82.1%,50.0%,https://leetcode.com/problems/merge-strings-alternately,,
+197,5 - Remaining,String / Math Implementation,bank,Todo,,7,Reverse Integer,Medium,32.1%,62.5%,https://leetcode.com/problems/reverse-integer,,
+198,5 - Remaining,String / Math Implementation,bank,Todo,,8,String to Integer (atoi),Medium,21.3%,50.0%,https://leetcode.com/problems/string-to-integer-atoi,,"Acceptance 21.3% - pure edge-case parsing, low algorithmic value"
+199,5 - Remaining,String / Math Implementation,bank,Todo,,31,Next Permutation,Medium,45.6%,37.5%,https://leetcode.com/problems/next-permutation,,
+200,5 - Remaining,String / Math Implementation,bank,Todo,,38,Count and Say,Medium,63.3%,37.5%,https://leetcode.com/problems/count-and-say,,
+201,5 - Remaining,String / Math Implementation,bank,Todo,,1344,Angle Between Hands of a Clock,Medium,69.7%,37.5%,https://leetcode.com/problems/angle-between-hands-of-a-clock,,
+202,5 - Remaining,Array / In-place Hashing,both,Todo,,41,First Missing Positive,Hard,43.2%,37.5%,https://leetcode.com/problems/first-missing-positive,,
+203,5 - Remaining,Hashing + Sorting,bank,Todo,,2007,Find Original Array From Doubled Array,Medium,40.9%,37.5%,https://leetcode.com/problems/find-original-array-from-doubled-array,,
+204,5 - Remaining,Hashing + Sorting,bank,Todo,,3020,Find the Maximum Number of Elements in Subset,Medium,42.3%,37.5%,https://leetcode.com/problems/find-the-maximum-number-of-elements-in-subset,,
+205,6 - Low yield for this loop,Novelty / Low Signal,bank,Todo,,412,Fizz Buzz,Easy,75.7%,37.5%,https://leetcode.com/problems/fizz-buzz,,Near-zero interview signal - skip unless you want a warm-up
+206,6 - Low yield for this loop,Novelty / Low Signal,bank,Todo,,1929,Concatenation of Array,Easy,90.2%,50.0%,https://leetcode.com/problems/concatenation-of-array,,Near-zero interview signal - skip unless you want a warm-up
+207,6 - Low yield for this loop,Novelty / Low Signal,bank,Todo,,1967,Number of Strings That Appear as Substrings in Word,Easy,86.1%,37.5%,https://leetcode.com/problems/number-of-strings-that-appear-as-substrings-in-word,,Near-zero interview signal - skip unless you want a warm-up
+208,6 - Low yield for this loop,Novelty / Low Signal,bank,Todo,,2667,Create Hello World Function,Easy,81.9%,37.5%,https://leetcode.com/problems/create-hello-world-function,,Near-zero interview signal - skip unless you want a warm-up
+209,6 - Low yield for this loop,Novelty / Low Signal,bank,Todo,,2913,Subarrays Distinct Element Sum of Squares I,Easy,80.3%,37.5%,https://leetcode.com/problems/subarrays-distinct-element-sum-of-squares-i,,Near-zero interview signal - skip unless you want a warm-up
+210,6 - Low yield for this loop,Novelty / Low Signal,bank,Todo,,3754,Concatenate Non-Zero Digits and Multiply by Sum I,Easy,66.3%,37.5%,https://leetcode.com/problems/concatenate-non-zero-digits-and-multiply-by-sum-i,,Near-zero interview signal - skip unless you want a warm-up
+211,6 - Low yield for this loop,Niche Advanced,bank,Todo,,2407,Longest Increasing Subsequence II,Hard,26.4%,37.5%,https://leetcode.com/problems/longest-increasing-subsequence-ii,,Acceptance 26.4%
+212,6 - Low yield for this loop,Niche Advanced,bank,Todo,,3699,Number of ZigZag Arrays I,Hard,50.5%,50.0%,https://leetcode.com/problems/number-of-zigzag-arrays-i,,"Obscure - needs segment tree / counting DP, very unlikely in a Google loop"
+213,6 - Low yield for this loop,Niche Advanced,bank,Todo,,3700,Number of ZigZag Arrays II,Hard,67.6%,37.5%,https://leetcode.com/problems/number-of-zigzag-arrays-ii,,"Obscure - needs segment tree / counting DP, very unlikely in a Google loop"
+214,6 - Low yield for this loop,SQL,bank,Todo,,175,Combine Two Tables,Easy,79.7%,50.0%,https://leetcode.com/problems/combine-two-tables,,SQL - not asked in a standard Google SWE loop; skip unless your role is data-adjacent
+215,6 - Low yield for this loop,SQL,bank,Todo,,181,Employees Earning More Than Their Managers,Easy,73.5%,37.5%,https://leetcode.com/problems/employees-earning-more-than-their-managers,,SQL - not asked in a standard Google SWE loop; skip unless your role is data-adjacent
+216,6 - Low yield for this loop,SQL,bank,Todo,,183,Customers Who Never Order,Easy,72.0%,37.5%,https://leetcode.com/problems/customers-who-never-order,,SQL - not asked in a standard Google SWE loop; skip unless your role is data-adjacent
+217,6 - Low yield for this loop,SQL,bank,Todo,,196,Delete Duplicate Emails,Easy,66.3%,37.5%,https://leetcode.com/problems/delete-duplicate-emails,,SQL - not asked in a standard Google SWE loop; skip unless your role is data-adjacent
+218,6 - Low yield for this loop,SQL,bank,Todo,,197,Rising Temperature,Easy,51.6%,37.5%,https://leetcode.com/problems/rising-temperature,,SQL - not asked in a standard Google SWE loop; skip unless your role is data-adjacent
+219,6 - Low yield for this loop,SQL,bank,Todo,,584,Find Customer Referee,Easy,73.1%,37.5%,https://leetcode.com/problems/find-customer-referee,,SQL - not asked in a standard Google SWE loop; skip unless your role is data-adjacent
+220,6 - Low yield for this loop,SQL,bank,Todo,,1148,Article Views I,Easy,76.7%,37.5%,https://leetcode.com/problems/article-views-i,,SQL - not asked in a standard Google SWE loop; skip unless your role is data-adjacent
+221,6 - Low yield for this loop,SQL,bank,Todo,,1661,Average Time of Process per Machine,Easy,66.8%,37.5%,https://leetcode.com/problems/average-time-of-process-per-machine,,SQL - not asked in a standard Google SWE loop; skip unless your role is data-adjacent
+222,6 - Low yield for this loop,SQL,bank,Todo,,1757,Recyclable and Low Fat Products,Easy,88.6%,50.0%,https://leetcode.com/problems/recyclable-and-low-fat-products,,SQL - not asked in a standard Google SWE loop; skip unless your role is data-adjacent
+223,6 - Low yield for this loop,SQL,bank,Todo,,1795,Rearrange Products Table,Easy,85.5%,37.5%,https://leetcode.com/problems/rearrange-products-table,,SQL - not asked in a standard Google SWE loop; skip unless your role is data-adjacent
+224,6 - Low yield for this loop,SQL,bank,Todo,,176,Second Highest Salary,Medium,47.5%,37.5%,https://leetcode.com/problems/second-highest-salary,,SQL - not asked in a standard Google SWE loop; skip unless your role is data-adjacent
+225,6 - Low yield for this loop,SQL,bank,Todo,,180,Consecutive Numbers,Medium,48.8%,37.5%,https://leetcode.com/problems/consecutive-numbers,,SQL - not asked in a standard Google SWE loop; skip unless your role is data-adjacent
+226,6 - Low yield for this loop,SQL,bank,Todo,,1341,Movie Rating,Medium,43.8%,37.5%,https://leetcode.com/problems/movie-rating,,SQL - not asked in a standard Google SWE loop; skip unless your role is data-adjacent
+227,6 - Low yield for this loop,SQL,bank,Todo,,1907,Count Salary Categories,Medium,64.8%,37.5%,https://leetcode.com/problems/count-salary-categories,,SQL - not asked in a standard Google SWE loop; skip unless your role is data-adjacent
